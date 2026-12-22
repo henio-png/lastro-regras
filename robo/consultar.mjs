@@ -96,6 +96,7 @@ async function github(metodo, caminho, corpo) {
   return r.json();
 }
 
+let aberto = null;
 const ligacao = (n) => (oficial(n.link) ? ` — [abrir](${n.link.replace(/[()\s]/g, encodeURIComponent)})` : "");
 if (novas.length || avisarVencidas) {
   const partes = ["> Uma publicação nova **não** quer dizer que a regra mudou. Projeto de lei também não é lei. Leia na fonte antes de alterar.", ""];
@@ -113,12 +114,14 @@ if (novas.length || avisarVencidas) {
   if (falhas.length) partes.push("", "**Não consultadas hoje:** " + falhas.map((f) => `${f.nome} (${estado.fontes[f.id].erro})`).join("; ") + ".");
   partes.push("", "**Conferir à mão:** " + manuais.map((f) => `[${f.nome}](${f.url})`).join(", ") + ".");
   const titulo = novas.length ? `Novidades de ${br(dia)}: ${novas.length} para ler` : `Regras para conferir em ${br(dia)}`;
-  await github("POST", "/issues", { title: titulo, body: partes.join("\n").slice(0, 60000), labels: ["aguardando revisão"] });
+  aberto = await github("POST", "/issues", { title: titulo, body: partes.join("\n").slice(0, 60000), labels: ["aguardando revisão"] });
   novidades.unshift(...novas);
   if (avisarVencidas) estado.vencidasAvisadas = chaveVencidas;
 }
 
-const abertas = ((await github("GET", "/issues?state=open&labels=" + encodeURIComponent("aguardando revisão") + "&per_page=100")) ?? []).length;
+const lista = (await github("GET", "/issues?state=open&labels=" + encodeURIComponent("aguardando revisão") + "&per_page=100")) ?? [];
+// A lista do GitHub demora a mostrar o aviso que acabou de ser aberto.
+const abertas = lista.length + (aberto && !lista.some((i) => i.number === aberto.number) ? 1 : 0);
 const linha = (f) => {
   const e = estado.fontes[f.id];
   return `| ${e.erro ? "⚠️ Falhou" : "✅ Consultada"} | [${f.nome}](${f.url.replaceAll("{ano}", ano).replaceAll("{periodo}", `${inicio}-${inicio + 3}`)}) | ${e.ultimoSucesso ? br(e.ultimoSucesso) : "nunca"} | ${e.erro ?? ""} |`;
