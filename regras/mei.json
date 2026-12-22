@@ -1,0 +1,1923 @@
+{
+ "schema": 1,
+ "version": 2,
+ "updatedOn": "2026-12-22",
+ "sources": {
+  "faq": {
+   "title": "gov.br — Perguntas frequentes do MEI",
+   "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/perguntas-frequentes",
+   "consultedOn": "2026-12-22"
+  },
+  "das": {
+   "title": "gov.br — Pagamento da contribuição mensal (DAS)",
+   "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/pagamento-de-contribuicao-mensal",
+   "consultedOn": "2026-12-22"
+  },
+  "agenda": {
+   "title": "Portal do Simples Nacional — Agenda",
+   "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/Agenda/Agenda.aspx",
+   "consultedOn": "2026-12-22"
+  },
+  "dasn": {
+   "title": "gov.br — Declaração Anual de Faturamento (DASN-SIMEI)",
+   "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/declaracao-anual-de-faturamento",
+   "consultedOn": "2026-12-22"
+  },
+  "nota": {
+   "title": "gov.br — Nota fiscal do MEI",
+   "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/nota-fiscal",
+   "consultedOn": "2026-12-22"
+  },
+  "nota2027": {
+   "title": "Resoluções CGSN nº 190, 195 e 196/2026 (arts. 106 e 106-C da Resolução nº 140)",
+   "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154194",
+   "consultedOn": "2026-12-22",
+   "publishedOn": "2026-10-22"
+  },
+  "lc238": {
+   "title": "Lei Complementar nº 238/2026, arts. 2º, 3º e 10",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp238.htm",
+   "consultedOn": "2026-12-22",
+   "publishedOn": "2026-10-21"
+  },
+  "lc214": {
+   "title": "Lei Complementar nº 214/2025, Anexo VII",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+   "consultedOn": "2026-12-22",
+   "publishedOn": "2025-01-16"
+  },
+  "lc123": {
+   "title": "Lei Complementar nº 123/2006, art. 18-A",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+   "consultedOn": "2026-12-22"
+  },
+  "cgsn140": {
+   "title": "Resolução CGSN nº 140/2018",
+   "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/92278",
+   "consultedOn": "2026-12-22"
+  },
+  "volta": {
+   "title": "Portal do Simples Nacional — orientação de 18/12/2026",
+   "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=c89ad002-be81-401e-8b4f-9fdbd0879fd7",
+   "consultedOn": "2026-12-21",
+   "publishedOn": "2026-12-18"
+  },
+  "cgsn190": {
+   "title": "Resolução CGSN nº 190/2026 (arts. 101, 106 e 106-B da Resolução nº 140)",
+   "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152832",
+   "consultedOn": "2026-12-22",
+   "publishedOn": "2026-08-10"
+  },
+  "cgsn196": {
+   "title": "Resolução CGSN nº 196/2026 (art. 106-C, parágrafo único) e nº 195/2026 (art. 106-C)",
+   "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154694",
+   "consultedOn": "2026-12-22",
+   "publishedOn": "2026-11-24"
+  },
+  "perdao": {
+   "title": "PGFN — Perguntas frequentes sobre o perdão do MEI (LC nº 238/2026, arts. 5º a 7º)",
+   "url": "https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-perdao-do-mei",
+   "consultedOn": "2026-12-22",
+   "publishedOn": "2026-10-23"
+  }
+ },
+ "categories": [
+  {
+   "id": "das",
+   "title": "DAS e pagamentos",
+   "description": "A guia que você paga todo mês",
+   "icon": "ic_nav_financial"
+  },
+  {
+   "id": "limite",
+   "title": "Limite de faturamento",
+   "description": "Quanto você pode vender no ano",
+   "icon": "ic_report"
+  },
+  {
+   "id": "declaracao",
+   "title": "Declaração anual",
+   "description": "O aviso de quanto você vendeu",
+   "icon": "ic_document"
+  },
+  {
+   "id": "nota",
+   "title": "Notas fiscais",
+   "description": "Quando emitir e como emitir",
+   "icon": "ic_receipt"
+  },
+  {
+   "id": "reforma",
+   "title": "Reforma tributária",
+   "description": "O que muda e o que não muda",
+   "icon": "ic_label"
+  },
+  {
+   "id": "mei2027",
+   "title": "Novas regras de 2027",
+   "description": "O que você precisa saber",
+   "icon": "ic_nav_mei"
+  },
+  {
+   "id": "funcionarios",
+   "title": "Contratar funcionário",
+   "description": "Quantos pode ter e quanto custa",
+   "icon": "ic_nav_clients"
+  },
+  {
+   "id": "debitos",
+   "title": "Dívidas e atrasos",
+   "description": "Como colocar em dia",
+   "icon": "ic_sale"
+  },
+  {
+   "id": "sair",
+   "title": "Sair do MEI",
+   "description": "Quando deixa de ser MEI e como voltar",
+   "icon": "ic_open"
+  },
+  {
+   "id": "atividades",
+   "title": "Atividades permitidas",
+   "description": "O que o MEI pode fazer",
+   "icon": "ic_service"
+  },
+  {
+   "id": "previdencia",
+   "title": "INSS e benefícios",
+   "description": "Aposentadoria, doença e maternidade",
+   "icon": "ic_attach"
+  },
+  {
+   "id": "obrigacoes",
+   "title": "Obrigações do MEI",
+   "description": "Tudo o que você precisa fazer",
+   "icon": "ic_calendar"
+  }
+ ],
+ "synonyms": [
+  [
+   "imposto",
+   "tributo",
+   "das",
+   "guia",
+   "boleto",
+   "contribuição",
+   "mensalidade",
+   "carnê"
+  ],
+  [
+   "vender",
+   "venda",
+   "faturar",
+   "faturamento",
+   "receita",
+   "faturei"
+  ],
+  [
+   "funcionário",
+   "empregado",
+   "ajudante",
+   "contratar"
+  ],
+  [
+   "atrasado",
+   "atraso",
+   "vencido",
+   "dívida",
+   "débito",
+   "devendo",
+   "devo",
+   "pendente"
+  ],
+  [
+   "declaração",
+   "declarar",
+   "dasn"
+  ],
+  [
+   "nota",
+   "nf",
+   "nfe",
+   "nfse"
+  ],
+  [
+   "aposentar",
+   "aposentadoria",
+   "inss",
+   "previdência"
+  ],
+  [
+   "doente",
+   "doença",
+   "auxílio",
+   "afastado"
+  ],
+  [
+   "grávida",
+   "maternidade",
+   "bebê",
+   "gravidez",
+   "parto"
+  ],
+  [
+   "fechar",
+   "encerrar",
+   "baixa",
+   "cancelar"
+  ],
+  [
+   "limite",
+   "teto",
+   "máximo"
+  ],
+  [
+   "parcelar",
+   "parcelamento",
+   "dividir",
+   "parcela"
+  ],
+  [
+   "profissão",
+   "atividade",
+   "ocupação",
+   "cnae",
+   "trabalho"
+  ],
+  [
+   "vence",
+   "vencimento",
+   "prazo",
+   "data",
+   "quando"
+  ],
+  [
+   "perdão",
+   "perdoada",
+   "perdoar",
+   "anistia",
+   "remissão"
+  ]
+ ],
+ "articles": [
+  {
+   "id": "o-que-e-das",
+   "category": "das",
+   "question": "O que é o DAS?",
+   "shortAnswer": "É a guia que o MEI paga todo mês.",
+   "detail": "O DAS junta em um valor só a contribuição do INSS e os impostos. O valor é fixo: não muda com o quanto você vendeu.",
+   "whatToDo": [
+    "Pague uma guia por mês.",
+    "Anote o pagamento no Lastro e guarde o comprovante."
+   ],
+   "deadline": "Todo dia 20.",
+   "who": "Todo MEI",
+   "source": "das",
+   "link": {
+    "label": "Gerar a guia no site oficial",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/pgmei.app/Identificacao"
+   },
+   "keywords": [
+    "das",
+    "guia",
+    "imposto",
+    "tributo",
+    "contribuição",
+    "mensal",
+    "boleto",
+    "significa"
+   ],
+   "year": 2026,
+   "action": "CALENDAR",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "valor-imposto",
+   "category": "das",
+   "question": "Quanto preciso pagar por mês?",
+   "shortAnswer": "Em 2026: {das:comercio} no comércio e indústria, {das:servicos} em serviços e {das:ambos} para quem faz os dois.",
+   "detail": "O valor é o mesmo vendendo muito ou pouco. Ele costuma mudar em janeiro, junto com o salário mínimo. O valor de 2027 ainda não foi confirmado.",
+   "whatToDo": [
+    "Veja em \"Meu Imposto\" quanto guardar por mês.",
+    "Use sempre o valor que aparece na guia oficial.",
+    "É caminhoneiro? O valor é outro: confira no site oficial."
+   ],
+   "who": "Todo MEI",
+   "source": "faq",
+   "link": {
+    "label": "Ver no gov.br",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/perguntas-frequentes"
+   },
+   "keywords": [
+    "quanto",
+    "valor",
+    "preço",
+    "custa",
+    "pagar",
+    "imposto",
+    "das",
+    "mensalidade",
+    "guardar",
+    "reservar"
+   ],
+   "year": 2026,
+   "action": "MY_TAX",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "vencimento-das",
+   "category": "das",
+   "question": "Quando vence o DAS?",
+   "shortAnswer": "Todo dia 20.",
+   "detail": "A guia de um mês vence no dia 20 do mês seguinte. Se não houver banco nesse dia, vale o dia útil seguinte.",
+   "whatToDo": [
+    "Ative os lembretes do Lastro.",
+    "Confira a data na própria guia: feriado da sua cidade pode mudar o dia."
+   ],
+   "deadline": "Dia 20 de cada mês.",
+   "who": "Todo MEI",
+   "source": "agenda",
+   "link": {
+    "label": "Gerar a guia no site oficial",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/pgmei.app/Identificacao"
+   },
+   "keywords": [
+    "quando",
+    "vence",
+    "vencimento",
+    "data",
+    "dia",
+    "prazo",
+    "das",
+    "guia"
+   ],
+   "year": 2026,
+   "action": "CALENDAR",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "pagar-das",
+   "category": "das",
+   "question": "Como pagar meu DAS?",
+   "shortAnswer": "Gere a guia no site oficial, com o seu CNPJ, e pague.",
+   "detail": "Dá para pagar por Pix, boleto, pagamento online ou débito automático. Com o DAS em dia, você conta tempo para os benefícios do INSS.",
+   "whatToDo": [
+    "Abra o site oficial e informe o seu CNPJ.",
+    "Escolha o ano e o mês e gere a guia.",
+    "Pague do jeito que preferir.",
+    "Anote o pagamento no Lastro."
+   ],
+   "deadline": "Até o dia 20.",
+   "who": "Todo MEI",
+   "source": "das",
+   "link": {
+    "label": "Gerar a guia no site oficial",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/pgmei.app/Identificacao"
+   },
+   "keywords": [
+    "como",
+    "pagar",
+    "pagamento",
+    "emitir",
+    "gerar",
+    "guia",
+    "boleto",
+    "pix",
+    "débito automático",
+    "imposto",
+    "das"
+   ],
+   "year": 2026,
+   "action": "CALENDAR",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "das-sem-venda",
+   "category": "das",
+   "question": "Não vendi nada. Preciso pagar o DAS?",
+   "shortAnswer": "Sim. O DAS é pago mesmo nos meses sem venda.",
+   "detail": "Enquanto você for MEI, a guia existe todo mês. Se o negócio parou de vez, veja se é o caso de fechar o MEI.",
+   "whatToDo": [
+    "Pague a guia do mês normalmente.",
+    "Parou de trabalhar? Veja \"Como fechar o MEI?\"."
+   ],
+   "deadline": "Até o dia 20.",
+   "who": "Todo MEI",
+   "source": "faq",
+   "link": {
+    "label": "Gerar a guia no site oficial",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/pgmei.app/Identificacao"
+   },
+   "keywords": [
+    "sem venda",
+    "não vendi",
+    "parado",
+    "zero",
+    "faturamento zero",
+    "pagar",
+    "das"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "das-atraso",
+   "category": "das",
+   "question": "O que acontece se eu atrasar o DAS?",
+   "shortAnswer": "O valor aumenta, com multa e juros, e você pode perder benefícios do INSS.",
+   "detail": "Os meses sem pagar não contam para os benefícios do INSS. Com 12 meses sem pagar e sem declarar, o MEI pode ser cancelado, e a dívida continua.",
+   "whatToDo": [
+    "A guia venceu até 13/10/2026? Veja antes a resposta sobre o perdão das dívidas.",
+    "Para as outras, gere uma nova guia: ela já sai com o valor atualizado.",
+    "Ficou pesado? Veja como parcelar."
+   ],
+   "deadline": "Quanto antes, menor a multa.",
+   "who": "Quem tem guia vencida",
+   "source": "faq",
+   "link": {
+    "label": "Gerar a guia no site oficial",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/pgmei.app/Identificacao"
+   },
+   "keywords": [
+    "atrasar",
+    "atraso",
+    "atrasado",
+    "vencido",
+    "multa",
+    "juros",
+    "não paguei",
+    "esqueci",
+    "das"
+   ],
+   "year": 2026,
+   "action": "CALENDAR",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "consultar-debitos",
+   "category": "das",
+   "question": "Como saber se devo alguma guia?",
+   "shortAnswer": "Consulte no site oficial, com o seu CNPJ.",
+   "detail": "O programa que gera a guia mostra os meses que estão em aberto. O Lastro só sabe o que você anotou aqui.",
+   "whatToDo": [
+    "Abra o site oficial e informe o CNPJ.",
+    "Escolha o ano e veja a situação de cada mês.",
+    "Anote no Lastro os que já estão pagos."
+   ],
+   "who": "Todo MEI",
+   "source": "faq",
+   "link": {
+    "label": "Gerar a guia no site oficial",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/pgmei.app/Identificacao"
+   },
+   "keywords": [
+    "consultar",
+    "débito",
+    "dívida",
+    "devo",
+    "devendo",
+    "pendência",
+    "extrato",
+    "situação",
+    "verificar"
+   ],
+   "year": 2026,
+   "action": "CALENDAR",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "limite",
+   "category": "limite",
+   "question": "Quanto posso vender por ano?",
+   "shortAnswer": "Em 2026, até {limite:2026}. Para 2027, a lei prevê {limite:2027}. Para 2028, {limite:2028}.",
+   "detail": "O limite vale de janeiro a dezembro e conta tudo o que você vendeu, sem descontar os gastos. A lei só libera o aumento se o orçamento do governo já contar com ele. O Congresso aprovou o orçamento de 2027 em 17/12/2026, mas até 22/12 não encontramos a assinatura do presidente nem a confirmação desse ponto.",
+   "whatToDo": [
+    "Registre todas as vendas no Lastro, inclusive as feitas fora do app.",
+    "Acompanhe em \"Meu Imposto\" quanto ainda pode vender.",
+    "Antes de contar com o limite maior, confirme no Portal do Simples Nacional."
+   ],
+   "deadline": "Recomeça todo mês de janeiro.",
+   "who": "Todo MEI",
+   "source": "lc238",
+   "link": {
+    "label": "Abrir o Portal do Empreendedor",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor"
+   },
+   "keywords": [
+    "limite",
+    "teto",
+    "faturamento",
+    "quanto",
+    "vender",
+    "máximo",
+    "81 mil",
+    "110 mil",
+    "ano"
+   ],
+   "year": 2026,
+   "action": "REVENUE",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "limite-abertura",
+   "category": "limite",
+   "question": "Abri o MEI neste ano. O limite é o mesmo?",
+   "shortAnswer": "Não. É menor: {limiteMes:2026} por mês de atividade em 2026.",
+   "detail": "Conte o mês em que abriu como mês inteiro. Quem abriu em outubro, por exemplo, tem 3 meses de limite. Para quem abrir em 2027, a lei prevê {limiteMes:2027} por mês, se o limite maior estiver valendo.",
+   "whatToDo": [
+    "Informe a data de abertura no Lastro: ele faz a conta."
+   ],
+   "who": "Quem abriu o MEI neste ano",
+   "source": "faq",
+   "link": {
+    "label": "Abrir o Portal do Empreendedor",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor"
+   },
+   "keywords": [
+    "abri",
+    "abertura",
+    "novo",
+    "proporcional",
+    "primeiro ano",
+    "limite",
+    "mês",
+    "faturamento"
+   ],
+   "year": 2026,
+   "action": "MY_TAX",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "o-que-conta",
+   "category": "limite",
+   "question": "O que entra no meu faturamento?",
+   "shortAnswer": "Tudo o que você vendeu, mesmo que o cliente ainda não tenha pago tudo.",
+   "detail": "Empréstimo, dinheiro seu colocado no negócio e transferência entre as suas contas não são venda. Se a venda foi desfeita, cancele no Lastro para ela sair da conta.",
+   "whatToDo": [
+    "Registre cada venda pelo valor total.",
+    "Lance também as vendas feitas fora do app.",
+    "Vende parcelado? Confirme com um contador como contar."
+   ],
+   "who": "Todo MEI",
+   "source": "lc123",
+   "link": {
+    "label": "Abrir o Portal do Empreendedor",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor"
+   },
+   "keywords": [
+    "conta",
+    "entra",
+    "faturamento",
+    "receita",
+    "empréstimo",
+    "pix",
+    "transferência",
+    "parcelado",
+    "cartão",
+    "bruto"
+   ],
+   "year": 2026,
+   "action": "REVENUE",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "faturamento-lucro",
+   "category": "limite",
+   "question": "Faturamento é o mesmo que lucro?",
+   "shortAnswer": "Não. Faturamento é o que vendeu. Lucro é o que sobrou.",
+   "detail": "Exemplo: você vendeu R$ 1.000, recebeu R$ 600 e gastou R$ 400. O faturamento é R$ 1.000, e é ele que conta para o limite do MEI.",
+   "whatToDo": [
+    "Veja a diferença com os seus números em \"Meu Imposto\"."
+   ],
+   "who": "Todo MEI",
+   "source": "lc123",
+   "link": {
+    "label": "Abrir o Portal do Empreendedor",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor"
+   },
+   "keywords": [
+    "faturamento",
+    "lucro",
+    "diferença",
+    "receita",
+    "recebido",
+    "sobra",
+    "ganho"
+   ],
+   "year": 2026,
+   "action": "MY_TAX",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "declaracao",
+   "category": "declaracao",
+   "question": "Como fazer minha declaração anual?",
+   "shortAnswer": "Some o que vendeu no ano e informe no site oficial.",
+   "detail": "O nome oficial é DASN-SIMEI. É gratuita e pede quanto veio de produtos, quanto veio de serviços e se você teve funcionário.",
+   "whatToDo": [
+    "Abra a declaração no Lastro e confira os valores.",
+    "Abra o site oficial e informe o CNPJ.",
+    "Preencha, envie e guarde o recibo.",
+    "O envio é só no site oficial, nunca pelo Lastro."
+   ],
+   "deadline": "Até 31 de maio do ano seguinte.",
+   "who": "Todo MEI",
+   "source": "dasn",
+   "link": {
+    "label": "Abrir a declaração oficial",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/dasnsimei.app/Identificacao"
+   },
+   "keywords": [
+    "como",
+    "fazer",
+    "declaração",
+    "declarar",
+    "dasn",
+    "simei",
+    "anual",
+    "enviar",
+    "entregar"
+   ],
+   "year": 2026,
+   "action": "OBLIGATIONS",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "declaracao-prazo",
+   "category": "declaracao",
+   "question": "Até quando entrego a declaração?",
+   "shortAnswer": "Até 31 de maio.",
+   "detail": "A declaração é sempre sobre o ano anterior. A de 2026 deve ser entregue até 31 de maio de 2027.",
+   "whatToDo": [
+    "Não deixe para o último dia."
+   ],
+   "deadline": "31 de maio.",
+   "who": "Todo MEI",
+   "source": "dasn",
+   "link": {
+    "label": "Abrir a declaração oficial",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/dasnsimei.app/Identificacao"
+   },
+   "keywords": [
+    "prazo",
+    "quando",
+    "data",
+    "até",
+    "maio",
+    "declaração",
+    "dasn",
+    "entregar"
+   ],
+   "year": 2026,
+   "action": "CALENDAR",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "declaracao-sem-venda",
+   "category": "declaracao",
+   "question": "Não vendi nada no ano. Preciso declarar?",
+   "shortAnswer": "Sim. Mesmo sem nenhuma venda.",
+   "detail": "Nesse caso, a declaração é feita com valor zero.",
+   "whatToDo": [
+    "Abra o site oficial e informe zero nas vendas."
+   ],
+   "deadline": "Até 31 de maio.",
+   "who": "Todo MEI",
+   "source": "dasn",
+   "link": {
+    "label": "Abrir a declaração oficial",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/dasnsimei.app/Identificacao"
+   },
+   "keywords": [
+    "sem venda",
+    "zero",
+    "não vendi",
+    "parado",
+    "declaração",
+    "declarar",
+    "obrigado"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "declaracao-atraso",
+   "category": "declaracao",
+   "question": "Atrasei a declaração. E agora?",
+   "shortAnswer": "Entregue assim que puder. Há uma multa de pelo menos R$ 50,00.",
+   "detail": "A multa é de 2% por mês de atraso, até 20%. Enquanto faltar declaração, o CNPJ pode ter restrições e você não consegue parcelar guias atrasadas.",
+   "whatToDo": [
+    "Entregue a declaração no site oficial.",
+    "Pague a guia da multa, que sai junto com o recibo."
+   ],
+   "deadline": "Quanto antes.",
+   "who": "Quem não entregou no prazo",
+   "source": "dasn",
+   "link": {
+    "label": "Abrir a declaração oficial",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/dasnsimei.app/Identificacao"
+   },
+   "keywords": [
+    "atraso",
+    "atrasada",
+    "atrasei",
+    "multa",
+    "esqueci",
+    "declaração",
+    "dasn",
+    "perdi prazo"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "declaracao-imposto-renda",
+   "category": "declaracao",
+   "question": "A declaração do MEI é o Imposto de Renda?",
+   "shortAnswer": "Não. São duas declarações diferentes.",
+   "detail": "A do MEI é da empresa. O Imposto de Renda é da pessoa. Ter MEI não obriga você a declarar o Imposto de Renda, mas outras regras podem obrigar.",
+   "whatToDo": [
+    "Entregue sempre a declaração do MEI.",
+    "Pergunte a um contador se também precisa entregar o Imposto de Renda."
+   ],
+   "who": "Todo MEI",
+   "source": "faq",
+   "link": {
+    "label": "Ver no gov.br",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/perguntas-frequentes"
+   },
+   "keywords": [
+    "imposto de renda",
+    "irpf",
+    "pessoa física",
+    "leão",
+    "declaração",
+    "diferença",
+    "cpf"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "nota-fiscal",
+   "category": "nota",
+   "question": "Preciso emitir nota fiscal?",
+   "shortAnswer": "Depende de para quem você vende.",
+   "detail": "Até 31/12/2026: para empresas e governo, sim. Para pessoas físicas, só se o cliente pedir ou se você for enviar o produto. A partir de 1º/01/2027: toda venda e todo serviço precisam de documento fiscal. Nas vendas para pessoa física sem CNPJ, a sua declaração anual pode servir como esse documento.",
+   "whatToDo": [
+    "Vende para empresas? Emita a nota em cada venda.",
+    "Vende para pessoas físicas? Anote todas as vendas no Lastro.",
+    "Se o cliente pedir a nota, emita."
+   ],
+   "deadline": "Para empresas, na hora da venda.",
+   "who": "Quem vende para empresas, e quem vende para pessoas físicas em alguns casos",
+   "source": "cgsn190",
+   "link": {
+    "label": "Ver como emitir no gov.br",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/nota-fiscal"
+   },
+   "keywords": [
+    "nota",
+    "fiscal",
+    "nf",
+    "emitir",
+    "preciso",
+    "obrigatório",
+    "obrigado",
+    "empresa",
+    "cnpj",
+    "cliente"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "nota-pessoa-fisica",
+   "category": "nota",
+   "question": "Como fica a nota para pessoa física em 2027?",
+   "shortAnswer": "A venda passa a pedir documento, mas há saídas simples.",
+   "detail": "A regra permite duas saídas para vendas a pessoa física sem CNPJ. Uma é usar a declaração anual do MEI (DASN-SIMEI) como documento. A outra é fazer uma nota só no mês, somando essas vendas, sem escrever o nome de cada cliente. Não vale para venda a empresa nem a pessoa que pede a nota com CNPJ.",
+   "whatToDo": [
+    "Anote todas as vendas, para a declaração sair certa.",
+    "Se escolher a nota do mês, faça até o último dia do mesmo mês.",
+    "Acompanhe as novidades em \"MEI 2027\"."
+   ],
+   "deadline": "A nota única do mês vai até o último dia do mês.",
+   "who": "Quem vende para pessoas físicas",
+   "source": "cgsn196",
+   "link": {
+    "label": "Ver como emitir no gov.br",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/nota-fiscal"
+   },
+   "keywords": [
+    "nota",
+    "pessoa física",
+    "2027",
+    "consumidor",
+    "mensal",
+    "consolidada",
+    "cpf",
+    "mudança"
+   ],
+   "year": 2027,
+   "validFrom": "2027-01-01",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "nota-servico",
+   "category": "nota",
+   "question": "Como emitir nota de serviço?",
+   "shortAnswer": "Pelo emissor nacional, que é gratuito.",
+   "detail": "A nota de serviço se chama NFS-e. O MEI não precisa de certificado digital para emitir.",
+   "whatToDo": [
+    "Abra o site oficial e faça o cadastro com o CNPJ.",
+    "Informe o cliente, o serviço e o valor.",
+    "Envie a nota ao cliente."
+   ],
+   "who": "Quem presta serviços",
+   "source": "nota",
+   "link": {
+    "label": "Ver como emitir no gov.br",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/nota-fiscal"
+   },
+   "keywords": [
+    "nota",
+    "serviço",
+    "nfse",
+    "nfs-e",
+    "emitir",
+    "como",
+    "emissor",
+    "prefeitura"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "nota-produto",
+   "category": "nota",
+   "question": "Como emitir nota de produto?",
+   "shortAnswer": "Pelo sistema do seu estado. Em alguns, há o aplicativo Nota Fiscal Fácil.",
+   "detail": "A nota de produto se chama NF-e. A partir de 2027, a regra manda usar de preferência a Nota Fiscal Fácil (NFF), que é gratuita. Ela depende do seu estado e pode pedir inscrição estadual. Onde não houver, pode existir a nota avulsa, no site da Secretaria da Fazenda.",
+   "whatToDo": [
+    "Veja no site da Secretaria da Fazenda do seu estado se a NFF está disponível.",
+    "Na dúvida, procure o Sebrae."
+   ],
+   "who": "Quem vende produtos",
+   "source": "cgsn190",
+   "link": {
+    "label": "Ver como emitir no gov.br",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/nota-fiscal"
+   },
+   "keywords": [
+    "nota",
+    "produto",
+    "nfe",
+    "nf-e",
+    "mercadoria",
+    "sefaz",
+    "avulsa",
+    "emitir",
+    "estado"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "recibo-nota",
+   "category": "nota",
+   "question": "O recibo do Lastro vale como nota?",
+   "shortAnswer": "Não. Recibo e orçamento não substituem a nota fiscal.",
+   "detail": "O recibo mostra que o cliente pagou. A nota é o documento oficial da venda. A partir de 2027, nas vendas a pessoa física sem CNPJ, a declaração anual do MEI pode servir como documento fiscal. O recibo continua não servindo.",
+   "whatToDo": [
+    "Use o recibo para o cliente e emita a nota quando for preciso."
+   ],
+   "who": "Todo MEI",
+   "source": "nota",
+   "link": {
+    "label": "Ver como emitir no gov.br",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/nota-fiscal"
+   },
+   "keywords": [
+    "recibo",
+    "comprovante",
+    "vale",
+    "nota",
+    "orçamento",
+    "substitui"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "guardar-notas",
+   "category": "nota",
+   "question": "Por quanto tempo guardo as notas?",
+   "shortAnswer": "Por 5 anos.",
+   "detail": "Guarde as notas do que você comprou e do que vendeu. Toda compra para o negócio também deve ter nota.",
+   "whatToDo": [
+    "Peça nota em toda compra.",
+    "Tire foto e guarde em \"Documentos\" no Lastro."
+   ],
+   "deadline": "5 anos, a partir da data da nota.",
+   "who": "Todo MEI",
+   "source": "faq",
+   "link": {
+    "label": "Ver no gov.br",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/perguntas-frequentes"
+   },
+   "keywords": [
+    "guardar",
+    "arquivar",
+    "tempo",
+    "anos",
+    "nota",
+    "compra",
+    "documento"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "reforma",
+   "category": "reforma",
+   "question": "O que a reforma tributária muda para mim?",
+   "shortAnswer": "Pouco no seu bolso: você continua pagando só o DAS, em valor fixo.",
+   "detail": "A reforma troca impostos antigos por dois novos, a CBS e o IBS. Para o MEI, eles entram dentro do DAS. O que muda mais é a forma de documentar as vendas.",
+   "whatToDo": [
+    "Continue pagando só o DAS.",
+    "Veja em \"Notas fiscais\" o que muda para as suas vendas.",
+    "O calendário da reforma ainda pode mudar: confirme no site oficial."
+   ],
+   "deadline": "Começa em 2027 e vai aos poucos até 2033.",
+   "who": "Todo MEI",
+   "source": "lc214",
+   "link": {
+    "label": "Ler a lei no Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+   },
+   "keywords": [
+    "reforma",
+    "tributária",
+    "muda",
+    "mudança",
+    "imposto novo",
+    "2027",
+    "cbs",
+    "ibs"
+   ],
+   "year": 2026,
+   "action": "MEI_2027",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "cbs-ibs",
+   "category": "reforma",
+   "question": "O que são CBS e IBS?",
+   "shortAnswer": "São os dois impostos novos da reforma.",
+   "detail": "Eles substituem impostos antigos. Para o MEI, a lei prevê R$ 1,00 por mês em 2027 e 2028: R$ 0,994 de CBS e R$ 0,006 de IBS. Isso não é o DAS inteiro. Na mesma guia continuam o INSS, que é a maior parte, e o imposto do estado ou da cidade.",
+   "whatToDo": [
+    "Você não precisa calcular nem pagar nada por fora."
+   ],
+   "who": "Todo MEI",
+   "source": "lc214",
+   "link": {
+    "label": "Ler a lei no Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+   },
+   "keywords": [
+    "cbs",
+    "ibs",
+    "sigla",
+    "imposto novo",
+    "reforma",
+    "significa"
+   ],
+   "year": 2026,
+   "deadline": "Começa em 1º de janeiro de 2027.",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "imposto-por-venda",
+   "category": "reforma",
+   "question": "Vou pagar imposto sobre cada venda?",
+   "shortAnswer": "Não.",
+   "detail": "O MEI não paga porcentagem das vendas. Desconfie de quem disser que você precisa pagar CBS ou IBS separado.",
+   "whatToDo": [
+    "Continue pagando só o DAS."
+   ],
+   "who": "Todo MEI",
+   "source": "lc214",
+   "link": {
+    "label": "Ler a lei no Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+   },
+   "keywords": [
+    "porcentagem",
+    "percentual",
+    "cada venda",
+    "por venda",
+    "alíquota",
+    "imposto",
+    "cbs",
+    "ibs",
+    "10%"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "funcionario",
+   "category": "funcionarios",
+   "question": "Quantos funcionários posso ter?",
+   "shortAnswer": "{empregados:2026} até o fim de 2026. A partir de janeiro de 2027, até {empregados:2027}.",
+   "detail": "Cada um deve receber 1 salário mínimo ou o piso da categoria. Ninguém é obrigado a contratar.",
+   "whatToDo": [
+    "Faça as contas antes de contratar.",
+    "Peça ajuda a um contador para registrar."
+   ],
+   "who": "Quem quer contratar",
+   "source": "lc238",
+   "link": {
+    "label": "Abrir o Portal do Empreendedor",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor"
+   },
+   "keywords": [
+    "funcionário",
+    "empregado",
+    "contratar",
+    "quantos",
+    "ajudante",
+    "dois",
+    "2027"
+   ],
+   "year": 2026,
+   "action": "PROFILE",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "funcionario-custo",
+   "category": "funcionarios",
+   "question": "Quanto custa um funcionário?",
+   "shortAnswer": "O salário mais 11%: 3% de INSS e 8% de FGTS.",
+   "detail": "Além disso, há férias, 13º e o que a categoria exigir, como vale-transporte. Esse custo não está no DAS.",
+   "whatToDo": [
+    "Some todos os custos antes de contratar.",
+    "Confirme com um contador o que vale para a sua categoria."
+   ],
+   "who": "Quem tem ou quer ter funcionário",
+   "source": "faq",
+   "link": {
+    "label": "Ver no gov.br",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/perguntas-frequentes"
+   },
+   "keywords": [
+    "custo",
+    "custa",
+    "funcionário",
+    "empregado",
+    "fgts",
+    "inss",
+    "férias",
+    "13",
+    "salário"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "funcionario-conjuge",
+   "category": "funcionarios",
+   "question": "Posso contratar meu marido ou minha esposa?",
+   "shortAnswer": "Pode.",
+   "detail": "O gov.br informa que o vínculo entre cônjuges ou companheiros não impede o registro. As regras e os custos são os mesmos de qualquer funcionário.",
+   "whatToDo": [
+    "Registre como qualquer outro empregado, com ajuda de um contador."
+   ],
+   "who": "Quem quer contratar o cônjuge",
+   "source": "faq",
+   "link": {
+    "label": "Ver no gov.br",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/perguntas-frequentes"
+   },
+   "keywords": [
+    "marido",
+    "esposa",
+    "cônjuge",
+    "companheiro",
+    "família",
+    "parente",
+    "contratar",
+    "funcionário"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "perdao",
+   "category": "debitos",
+   "question": "Minha dívida do MEI vai ser perdoada?",
+   "shortAnswer": "A parte do INSS, sim, se a guia venceu até 13/10/2026. O perdão vale em 1º de janeiro de 2027.",
+   "detail": "É automático: não precisa pedir nem pagar ninguém. Vale mesmo se a dívida estiver parcelada, em Dívida Ativa ou se o CNPJ já foi fechado. Não entra o imposto do estado ou da cidade que vem na mesma guia. O que já foi pago não é devolvido. Quem discute a dívida na Justiça tem um procedimento próprio.",
+   "whatToDo": [
+    "Consulte sua situação no Regularize e no Portal do Simples Nacional em janeiro.",
+    "Continua MEI? Pague em dia as próximas guias: atrasar nos 6 meses seguintes cancela o perdão.",
+    "Pergunte ao INSS (135) se os meses perdoados contam para a aposentadoria: isso ainda não foi definido.",
+    "Desconfie de quem cobrar para fazer o pedido."
+   ],
+   "deadline": "A baixa automática começa em 1º de janeiro de 2027.",
+   "who": "Quem tem guias do MEI vencidas até 13/10/2026",
+   "source": "perdao",
+   "link": {
+    "label": "Ler as perguntas da Procuradoria",
+    "url": "https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-perdao-do-mei"
+   },
+   "keywords": [
+    "perdão",
+    "anistia",
+    "remissão",
+    "dívida",
+    "desenrola",
+    "cancelar",
+    "2027"
+   ],
+   "year": 2027,
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04",
+   "validFrom": "2027-01-01"
+  },
+  {
+   "id": "regularizar",
+   "category": "debitos",
+   "question": "Estou com guias atrasadas. Como resolvo?",
+   "shortAnswer": "Gere novas guias no site oficial ou peça o parcelamento.",
+   "detail": "A guia nova já sai com multa e juros. A dívida continua existindo mesmo se o MEI for fechado.",
+   "whatToDo": [
+    "Guia vencida até 13/10/2026? Veja antes a resposta sobre o perdão das dívidas.",
+    "Veja no site oficial quais meses estão em aberto.",
+    "Gere a guia de cada mês e pague.",
+    "Se ficou pesado, peça o parcelamento."
+   ],
+   "deadline": "Quanto antes, menor a multa.",
+   "who": "Quem tem guia vencida",
+   "source": "das",
+   "link": {
+    "label": "Ver pagamento e parcelamento",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/pagamento-de-contribuicao-mensal"
+   },
+   "keywords": [
+    "atrasado",
+    "regularizar",
+    "dívida",
+    "débito",
+    "resolver",
+    "colocar em dia",
+    "pagar",
+    "das",
+    "guia"
+   ],
+   "year": 2026,
+   "action": "CALENDAR",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "parcelar",
+   "category": "debitos",
+   "question": "Posso parcelar as guias atrasadas?",
+   "shortAnswer": "Sim, com parcela mínima de R$ 50,00.",
+   "detail": "O pedido é feito no site oficial. Antes, é preciso entregar as declarações anuais que faltam.",
+   "whatToDo": [
+    "Guia vencida até 13/10/2026? Veja antes a resposta sobre o perdão das dívidas.",
+    "Entregue as declarações em atraso.",
+    "Abra a página de parcelamento e siga os passos.",
+    "Pague a primeira parcela no prazo."
+   ],
+   "who": "Quem tem guia vencida",
+   "source": "das",
+   "link": {
+    "label": "Ver pagamento e parcelamento",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/pagamento-de-contribuicao-mensal"
+   },
+   "keywords": [
+    "parcelar",
+    "parcelamento",
+    "parcela",
+    "dividir",
+    "dívida",
+    "atrasado",
+    "acordo"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "divida-ativa",
+   "category": "debitos",
+   "question": "Minha dívida foi para a Dívida Ativa. O que é isso?",
+   "shortAnswer": "A cobrança passou para a Procuradoria da Fazenda Nacional.",
+   "detail": "A dívida pode ser consultada e negociada no portal Regularize, que é oficial.",
+   "whatToDo": [
+    "Guia vencida até 13/10/2026? Veja antes a resposta sobre o perdão das dívidas.",
+    "Abra o Regularize e consulte pelo CNPJ.",
+    "Veja as opções de pagamento ou parcelamento."
+   ],
+   "who": "Quem recebeu aviso de dívida ativa",
+   "source": "faq",
+   "link": {
+    "label": "Abrir o Regularize (PGFN)",
+    "url": "https://www.regularize.pgfn.gov.br/"
+   },
+   "keywords": [
+    "dívida ativa",
+    "pgfn",
+    "procuradoria",
+    "cobrança",
+    "regularize",
+    "protesto",
+    "inscrição"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "golpe",
+   "category": "debitos",
+   "question": "Recebi uma cobrança. Pode ser golpe?",
+   "shortAnswer": "Pode. A conta mensal do MEI é a guia oficial, gerada no site do governo.",
+   "detail": "Pagamento a associação não é obrigatório. Golpistas usam boletos e mensagens parecidos com os do governo.",
+   "whatToDo": [
+    "Não pague pelo link da mensagem.",
+    "Gere a guia você mesmo no site oficial.",
+    "Na dúvida, procure o Sebrae ou um contador."
+   ],
+   "who": "Todo MEI",
+   "source": "faq",
+   "link": {
+    "label": "Gerar a guia no site oficial",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/pgmei.app/Identificacao"
+   },
+   "keywords": [
+    "golpe",
+    "boleto falso",
+    "cobrança",
+    "associação",
+    "mensagem",
+    "whatsapp",
+    "fraude",
+    "taxa"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "passei-limite",
+   "category": "sair",
+   "question": "Passei do limite. E agora?",
+   "shortAnswer": "Você precisa comunicar e pode sair do MEI. O efeito depende de quanto passou.",
+   "detail": "Passou até 20%: em geral, você deixa de ser MEI em 1º de janeiro do ano seguinte. Passou mais de 20%: a saída volta para 1º de janeiro do mesmo ano, ou para a data de abertura se você abriu nesse ano, e há imposto para acertar. Sair do MEI se chama desenquadramento.",
+   "whatToDo": [
+    "Não deixe de registrar vendas para esconder o valor.",
+    "Procure um contador antes de comunicar.",
+    "Passou em 2026? Veja a resposta sobre voltar ao MEI."
+   ],
+   "deadline": "A comunicação vai até o último dia útil do mês seguinte ao que passou do limite.",
+   "who": "Quem vendeu mais que o limite",
+   "source": "faq",
+   "link": {
+    "label": "Abrir o Portal do Simples Nacional",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/"
+   },
+   "keywords": [
+    "passei",
+    "limite",
+    "excesso",
+    "ultrapassei",
+    "20%",
+    "desenquadramento",
+    "sair",
+    "acima",
+    "estourei"
+   ],
+   "year": 2026,
+   "action": "MY_TAX",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "motivos-sair",
+   "category": "sair",
+   "question": "O que faz a pessoa deixar de ser MEI?",
+   "shortAnswer": "Passar do limite é um dos motivos, mas há outros.",
+   "detail": "Também deixa de ser MEI quem abre filial, tem sócio, participa de outra empresa, tem funcionários além do permitido ou faz atividade fora da lista.",
+   "whatToDo": [
+    "Antes de mudar algo no negócio, confira se ainda pode ser MEI.",
+    "Se já mudou, procure um contador."
+   ],
+   "who": "Todo MEI",
+   "source": "faq",
+   "link": {
+    "label": "Abrir o Portal do Simples Nacional",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/"
+   },
+   "keywords": [
+    "desenquadramento",
+    "motivo",
+    "sair",
+    "sócio",
+    "filial",
+    "perder",
+    "deixar",
+    "excluído"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "voltar-mei",
+   "category": "sair",
+   "question": "Saí do MEI por vender demais em 2026. Posso voltar?",
+   "shortAnswer": "Pode, se vendeu até R$ 110.000,00 em 2026 e comunicou que passou do limite.",
+   "detail": "De R$ 81.000,01 a R$ 97.200,00 (até 20% a mais): a volta é automática em 1º de janeiro. De R$ 97.200,01 a R$ 110.000,00: é preciso pedir. Quem abriu em 2026 usa valores proporcionais aos meses, contando o mês de abertura como inteiro. Quem foi tirado do MEI por outro motivo não entra nesta regra.",
+   "whatToDo": [
+    "Consulte a sua situação em \"Consulta Optantes\".",
+    "Se precisar pedir, faça a opção no Portal do Simples Nacional."
+   ],
+   "deadline": "De 4 a 29 de janeiro de 2027.",
+   "who": "Quem saiu do MEI por excesso de vendas em 2026",
+   "source": "volta",
+   "link": {
+    "label": "Abrir o Portal do Simples Nacional",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/"
+   },
+   "keywords": [
+    "voltar",
+    "retorno",
+    "reenquadramento",
+    "saí",
+    "opção",
+    "janeiro",
+    "2027",
+    "excesso"
+   ],
+   "year": 2027,
+   "validTo": "2027-01-29",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "fechar-mei",
+   "category": "sair",
+   "question": "Como fechar o MEI?",
+   "shortAnswer": "Pelo Portal do Empreendedor, de graça.",
+   "detail": "Dá para fechar mesmo com dívida, mas ela continua. Depois de fechar, é preciso entregar uma declaração final. O mesmo CNPJ não pode ser reaberto.",
+   "whatToDo": [
+    "Abra o Portal do Empreendedor e peça a baixa.",
+    "Entregue a declaração final (situação especial).",
+    "Pague ou parcele o que ficou em aberto."
+   ],
+   "deadline": "A declaração final tem prazo próprio: confira ao fechar.",
+   "who": "Quem parou com o negócio",
+   "source": "faq",
+   "link": {
+    "label": "Abrir o Portal do Empreendedor",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor"
+   },
+   "keywords": [
+    "fechar",
+    "baixa",
+    "encerrar",
+    "cancelar",
+    "parar",
+    "cnpj",
+    "extinção",
+    "desistir"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "atividades-permitidas",
+   "category": "atividades",
+   "question": "Quais atividades o MEI pode ter?",
+   "shortAnswer": "Só as que estão na lista oficial.",
+   "detail": "A lista é do Comitê Gestor do Simples Nacional e muda de tempos em tempos.",
+   "whatToDo": [
+    "Abra a lista e procure a sua atividade.",
+    "Confira de novo antes de acrescentar uma atividade."
+   ],
+   "who": "Todo MEI",
+   "source": "cgsn140",
+   "link": {
+    "label": "Ver a lista de atividades",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/quero-ser-mei/atividades-permitidas"
+   },
+   "keywords": [
+    "atividade",
+    "ocupação",
+    "cnae",
+    "lista",
+    "permitida",
+    "profissão",
+    "pode ser",
+    "trabalho"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "atividade-fora",
+   "category": "atividades",
+   "question": "Minha atividade não está na lista. E agora?",
+   "shortAnswer": "Então ela não pode ser feita como MEI.",
+   "detail": "Se a sua atividade saiu da lista, é preciso sair do MEI ou retirar essa atividade do cadastro, se você não trabalha mais com ela.",
+   "whatToDo": [
+    "Procure um contador para saber qual é o melhor tipo de empresa."
+   ],
+   "who": "Quem trabalha com atividade fora da lista",
+   "source": "faq",
+   "link": {
+    "label": "Ver a lista de atividades",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/quero-ser-mei/atividades-permitidas"
+   },
+   "keywords": [
+    "atividade",
+    "fora",
+    "lista",
+    "não permitida",
+    "excluída",
+    "profissão",
+    "ocupação"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "clt-mei",
+   "category": "atividades",
+   "question": "Tenho carteira assinada. Posso ser MEI?",
+   "shortAnswer": "Pode.",
+   "detail": "Ter emprego com carteira assinada não impede. Mas, se for demitido sem justa causa, o seguro-desemprego pode ser negado.",
+   "whatToDo": [
+    "Pense nisso antes de abrir o MEI."
+   ],
+   "who": "Quem trabalha com carteira assinada",
+   "source": "faq",
+   "link": {
+    "label": "Abrir o Portal do Empreendedor",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor"
+   },
+   "keywords": [
+    "carteira assinada",
+    "clt",
+    "emprego",
+    "empregado",
+    "seguro-desemprego",
+    "junto",
+    "ao mesmo tempo"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "outra-empresa",
+   "category": "atividades",
+   "question": "Posso ter outra empresa além do MEI?",
+   "shortAnswer": "Não.",
+   "detail": "Quem é MEI não pode ser dono, sócio nem administrador de outra empresa. Também não pode ter filial.",
+   "whatToDo": [
+    "Se isso já aconteceu, procure um contador."
+   ],
+   "who": "Todo MEI",
+   "source": "faq",
+   "link": {
+    "label": "Abrir o Portal do Empreendedor",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor"
+   },
+   "keywords": [
+    "outra empresa",
+    "sócio",
+    "dois cnpj",
+    "filial",
+    "administrador",
+    "segundo mei"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "beneficios",
+   "category": "previdencia",
+   "question": "Quais benefícios do INSS o MEI tem?",
+   "shortAnswer": "Aposentadoria, auxílio por doença e salário-maternidade, entre outros.",
+   "detail": "A família também pode ter pensão por morte e auxílio-reclusão. Cada benefício tem exigências próprias. Como MEI, a contagem mínima para os benefícios começa no primeiro DAS pago em dia. O que você já contribuiu antes de ser MEI também pode contar.",
+   "whatToDo": [
+    "Mantenha o DAS em dia.",
+    "Ficou sem pagar? Em regra, a proteção do INSS dura até 12 meses após o último pagamento.",
+    "Consulte a sua situação no aplicativo Meu INSS ou pelo telefone 135."
+   ],
+   "who": "Todo MEI",
+   "source": "faq",
+   "link": {
+    "label": "Abrir o site do INSS",
+    "url": "https://www.gov.br/inss/pt-br"
+   },
+   "keywords": [
+    "inss",
+    "benefício",
+    "direito",
+    "previdência",
+    "aposentadoria",
+    "auxílio",
+    "pensão",
+    "maternidade"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "aposentadoria",
+   "category": "previdencia",
+   "question": "Com quantos anos o MEI se aposenta?",
+   "shortAnswer": "Mulher aos 62 anos e homem aos 65, pela regra geral.",
+   "detail": "É preciso ter contribuído por 15 anos (mulher) ou 20 anos (homem). Quem já contribuía antes de 13/11/2019 pode ter regras de transição. Se você só contribuiu como MEI, o valor é de 1 salário mínimo. O INSS do MEI é reduzido (5%): para algumas regras por tempo de contribuição, pode ser preciso completar o valor.",
+   "whatToDo": [
+    "Veja no Meu INSS quanto tempo você já tem.",
+    "Antes de pagar qualquer complemento, confirme com o INSS pelo 135."
+   ],
+   "who": "Todo MEI",
+   "source": "faq",
+   "link": {
+    "label": "Abrir o site do INSS",
+    "url": "https://www.gov.br/inss/pt-br"
+   },
+   "keywords": [
+    "aposentadoria",
+    "aposentar",
+    "idade",
+    "anos",
+    "tempo",
+    "inss",
+    "quando",
+    "valor"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "auxilio-doenca",
+   "category": "previdencia",
+   "question": "Fiquei doente. Tenho direito a auxílio?",
+   "shortAnswer": "Em regra, sim, depois de 12 contribuições.",
+   "detail": "Também é preciso manter a proteção do INSS, que em regra dura até 12 meses após o último pagamento. Em caso de acidente e de algumas doenças graves previstas em lei, não é preciso esperar as 12 contribuições. O INSS avalia cada caso.",
+   "whatToDo": [
+    "Peça pelo Meu INSS ou pelo telefone 135.",
+    "Tenha em mãos os documentos médicos."
+   ],
+   "who": "Quem não consegue trabalhar por doença ou acidente",
+   "source": "faq",
+   "link": {
+    "label": "Abrir o site do INSS",
+    "url": "https://www.gov.br/inss/pt-br"
+   },
+   "keywords": [
+    "doença",
+    "doente",
+    "auxílio",
+    "acidente",
+    "afastado",
+    "licença",
+    "inss",
+    "perícia"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "maternidade",
+   "category": "previdencia",
+   "question": "A MEI tem salário-maternidade?",
+   "shortAnswer": "Sim, por 120 dias.",
+   "detail": "Vale para parto, adoção e guarda para adoção. O pedido é feito ao INSS.",
+   "whatToDo": [
+    "Peça pelo Meu INSS ou pelo telefone 135."
+   ],
+   "who": "Quem teve filho ou adotou",
+   "source": "faq",
+   "link": {
+    "label": "Abrir o site do INSS",
+    "url": "https://www.gov.br/inss/pt-br"
+   },
+   "keywords": [
+    "maternidade",
+    "grávida",
+    "gravidez",
+    "bebê",
+    "filho",
+    "adoção",
+    "licença",
+    "salário"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "das-afastado",
+   "category": "previdencia",
+   "question": "Pago o DAS enquanto recebo benefício?",
+   "shortAnswer": "Depende do mês.",
+   "detail": "Se o benefício por doença ou maternidade cobre o mês inteiro, a parte do INSS não é cobrada. Se começa ou termina no meio do mês, o DAS desse mês é pago inteiro.",
+   "whatToDo": [
+    "Informe o benefício ao gerar a guia no site oficial."
+   ],
+   "who": "Quem recebe auxílio-doença ou salário-maternidade",
+   "source": "faq",
+   "link": {
+    "label": "Gerar a guia no site oficial",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/pgmei.app/Identificacao"
+   },
+   "keywords": [
+    "afastado",
+    "benefício",
+    "auxílio",
+    "maternidade",
+    "pagar",
+    "das",
+    "guia",
+    "doente"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "obrigacoes-mei",
+   "category": "obrigacoes",
+   "question": "O que todo MEI precisa fazer?",
+   "shortAnswer": "Pagar o DAS todo mês e entregar a declaração uma vez por ano.",
+   "detail": "Além disso, emitir nota quando for preciso, guardar os documentos e respeitar o limite de vendas.",
+   "whatToDo": [
+    "Pague o DAS até o dia 20.",
+    "Entregue a declaração até 31 de maio.",
+    "Anote todas as vendas.",
+    "Guarde as notas por 5 anos."
+   ],
+   "who": "Todo MEI",
+   "source": "faq",
+   "link": {
+    "label": "Abrir o Portal do Empreendedor",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor"
+   },
+   "keywords": [
+    "obrigação",
+    "obrigações",
+    "preciso",
+    "fazer",
+    "dever",
+    "regular",
+    "todo mei",
+    "lista"
+   ],
+   "year": 2026,
+   "action": "OBLIGATIONS",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "relatorio-mensal",
+   "category": "obrigacoes",
+   "question": "Preciso fazer o relatório mensal de vendas?",
+   "shortAnswer": "Até dezembro de 2026, sim. A partir de 2027, essa obrigação acaba.",
+   "detail": "É um formulário simples com o total vendido no mês, guardado junto com as notas. Você não envia para ninguém, mas precisa ter se for pedido. A Resolução CGSN nº 190/2026 retirou essa exigência a partir de 1º/01/2027.",
+   "whatToDo": [
+    "Preencha até o relatório de dezembro de 2026.",
+    "Guarde por 5 anos.",
+    "Em 2027, continue anotando todas as vendas: você precisa delas para a declaração anual."
+   ],
+   "deadline": "Até o dia 20 do mês seguinte.",
+   "who": "Todo MEI",
+   "source": "cgsn190",
+   "link": {
+    "label": "Abrir o Portal do Empreendedor",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor"
+   },
+   "keywords": [
+    "relatório",
+    "mensal",
+    "receitas brutas",
+    "formulário",
+    "mês",
+    "controle"
+   ],
+   "year": 2026,
+   "validTo": "2027-01-20",
+   "action": "REVENUE",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "relatorio-2027",
+   "category": "obrigacoes",
+   "question": "O relatório mensal acabou em 2027?",
+   "shortAnswer": "Sim. O formulário mensal deixa de ser obrigatório em 1º de janeiro de 2027.",
+   "detail": "Mas você continua responsável por saber quanto vendeu. Sem esse controle, não dá para fazer a declaração anual nem saber se passou do limite.",
+   "whatToDo": [
+    "Anote todas as vendas no Lastro.",
+    "Guarde os relatórios de 2026 por 5 anos."
+   ],
+   "who": "Todo MEI",
+   "source": "cgsn190",
+   "link": {
+    "label": "Ler a Resolução CGSN nº 190/2026",
+    "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152832"
+   },
+   "keywords": [
+    "relatório",
+    "mensal",
+    "receitas",
+    "formulário"
+   ],
+   "year": 2027,
+   "validFrom": "2027-01-01",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "contador",
+   "category": "obrigacoes",
+   "question": "O MEI precisa de contador?",
+   "shortAnswer": "Para o dia a dia, em geral não. Em alguns casos, vale muito a pena.",
+   "detail": "Procure um contador se passar do limite, contratar funcionário, tiver dívida grande ou quiser mudar o tipo de empresa.",
+   "whatToDo": [
+    "Gere no Lastro o relatório do mês e envie ao contador."
+   ],
+   "who": "Todo MEI",
+   "source": "faq",
+   "link": {
+    "label": "Abrir o Portal do Empreendedor",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor"
+   },
+   "keywords": [
+    "contador",
+    "contabilidade",
+    "precisa",
+    "ajuda",
+    "profissional",
+    "obrigatório"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  }
+ ],
+ "mei2027": [
+  {
+   "id": "das-valor-2027",
+   "kind": "OBLIGATION",
+   "question": "O DAS vai ficar mais caro?",
+   "answer": "Deve subir um pouco.",
+   "whatChanged": "A maior parte acompanha o salário mínimo, e o decreto com o valor de 2027 não tinha sido encontrado na data desta consulta. A lei também prevê mais R$ 1,00 por mês para os novos tributos, dentro da mesma guia.",
+   "who": "Todo MEI.",
+   "when": "Na guia de janeiro, que vence em fevereiro de 2027.",
+   "whatToDo": "Use o valor que aparecer na guia oficial.",
+   "source": "lc214",
+   "awaiting": true,
+   "articleId": "valor-imposto",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "dasn-2027",
+   "kind": "OBLIGATION",
+   "question": "Ainda preciso fazer a declaração anual?",
+   "answer": "Sim, até 31 de maio de 2027.",
+   "whatChanged": "Nada mudou na obrigação: você informa quanto vendeu em 2026, mesmo que não tenha vendido nada.",
+   "who": "Todo MEI.",
+   "when": "Já vale.",
+   "whatToDo": "Registre as suas vendas no Lastro: ele junta os valores do ano para você conferir.",
+   "source": "dasn",
+   "articleId": "declaracao",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "limite-2027",
+   "kind": "BENEFIT",
+   "question": "Quanto vou poder vender?",
+   "answer": "Até {limite:2027} no ano.",
+   "whatChanged": "Em 2026 são {limite:2026}. A partir de 2028, {limite:2028}. Quem abrir em 2027 terá {limiteMes:2027} por mês de atividade. A lei só libera o aumento se o orçamento do governo contar com ele.",
+   "who": "Todo MEI.",
+   "when": "A partir de 1º de janeiro de 2027.",
+   "whatToDo": "Antes de contar com o limite maior, confirme com um contador ou no Portal do Simples Nacional.",
+   "source": "lc238",
+   "validFrom": "2027-01-01",
+   "conditional": true,
+   "articleId": "limite",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "empregados-2027",
+   "kind": "BENEFIT",
+   "question": "Vou poder ter 2 funcionários?",
+   "answer": "Sim, a partir de janeiro de 2027.",
+   "whatChanged": "O número passa de {empregados:2026} para {empregados:2027}. Cada um deve receber 1 salário mínimo ou o piso da categoria.",
+   "who": "Quem quiser contratar. Ninguém é obrigado.",
+   "when": "A partir de 1º de janeiro de 2027.",
+   "whatToDo": "Veja os custos com um contador antes de contratar.",
+   "source": "lc238",
+   "validFrom": "2027-01-01",
+   "articleId": "funcionario",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "perdao-2027",
+   "kind": "BENEFIT",
+   "question": "Minha dívida do MEI vai ser perdoada?",
+   "answer": "A parte do INSS, sim, se a guia venceu até 13/10/2026.",
+   "whatChanged": "Uma lei de 2026 cancela essas dívidas. O imposto do estado ou da cidade não entra.",
+   "who": "Quem tem guias vencidas até 13/10/2026.",
+   "when": "Automático, a partir de 1º de janeiro de 2027.",
+   "whatToDo": "Não pague ninguém para pedir. Se continua MEI, pague em dia as próximas guias: atrasar cancela o perdão.",
+   "source": "perdao",
+   "validFrom": "2027-01-01",
+   "articleId": "perdao",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "relatorio-2027",
+   "kind": "BENEFIT",
+   "question": "Ainda preciso fazer o relatório mensal?",
+   "answer": "Não, a partir de janeiro de 2027.",
+   "whatChanged": "O formulário mensal de vendas deixa de ser obrigatório.",
+   "who": "Todo MEI.",
+   "when": "A partir de 1º de janeiro de 2027.",
+   "whatToDo": "Continue anotando suas vendas no Lastro: a declaração anual continua.",
+   "source": "cgsn190",
+   "validFrom": "2027-01-01",
+   "articleId": "relatorio-2027",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "nota-2027",
+   "kind": "DEPENDS",
+   "question": "Preciso dar nota em toda venda?",
+   "answer": "Depende de para quem você vende.",
+   "whatChanged": "Toda venda passa a precisar de documento. Para pessoa física sem CNPJ, a sua declaração anual pode servir para isso. Outra opção é uma nota só por mês, somando essas vendas. Para empresas, a nota já era obrigatória.",
+   "who": "Quem vende para pessoas físicas.",
+   "when": "A partir de 1º de janeiro de 2027.",
+   "whatToDo": "Anote todas as vendas no Lastro. O funcionamento da declaração como documento ainda pode ganhar detalhes.",
+   "source": "cgsn196",
+   "validFrom": "2027-01-01",
+   "articleId": "nota-pessoa-fisica",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "retorno-2027",
+   "kind": "DEPENDS",
+   "question": "Saí do MEI por vender demais em 2026. Posso voltar?",
+   "answer": "Pode, se vendeu até R$ 110.000,00 em 2026.",
+   "whatChanged": "De R$ 81.000,01 a R$ 97.200,00, a volta é automática em 1º de janeiro. De R$ 97.200,01 a R$ 110.000,00, é preciso pedir. Quem abriu em 2026 usa valores proporcionais. Quem saiu do MEI por outro motivo não entra nesta regra.",
+   "who": "Quem comunicou que passou do limite em 2026.",
+   "when": "O pedido vai de 4 a 29 de janeiro de 2027.",
+   "whatToDo": "Consulte a sua situação em \"Consulta Optantes\", no Portal do Simples Nacional.",
+   "source": "volta",
+   "validFrom": "2027-01-01",
+   "validTo": "2027-01-29",
+   "articleId": "voltar-mei",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "das-dia-20",
+   "kind": "UNCHANGED",
+   "question": "Quando pago o DAS?",
+   "answer": "Todo dia 20.",
+   "whatChanged": "Nada. É a guia do mês anterior. Se não houver banco nesse dia, vale o dia útil seguinte.",
+   "who": "Todo MEI.",
+   "when": "Já vale.",
+   "whatToDo": "Ative os lembretes do Lastro para não perder a data.",
+   "source": "agenda",
+   "articleId": "vencimento-das",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "sem-percentual",
+   "kind": "UNCHANGED",
+   "question": "Vou pagar imposto sobre cada venda?",
+   "answer": "Não.",
+   "whatChanged": "A reforma cria dois impostos novos, a CBS e o IBS. Para o MEI, eles entram no DAS em valor fixo: R$ 1,00 por mês em 2027 e 2028.",
+   "who": "Todo MEI.",
+   "when": "CBS e IBS entram no DAS a partir de 1º de janeiro de 2027.",
+   "whatToDo": "Continue pagando só o DAS.",
+   "source": "lc214",
+   "articleId": "imposto-por-venda",
+   "updatedOn": "2026-12-22"
+  }
+ ]
+}

@@ -1,0 +1,1272 @@
+{
+ "schema": 1,
+ "version": 2,
+ "updatedOn": "2026-12-22",
+ "sources": {
+  "manual": {
+   "title": "Receita Federal — Perguntas e Respostas do Imposto de Renda 2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf",
+   "consultedOn": "2026-12-22",
+   "publishedOn": "2026-04-23"
+  },
+  "tabela": {
+   "title": "Receita Federal — Tributação de 2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026",
+   "consultedOn": "2026-12-22"
+  },
+  "lei15270": {
+   "title": "Lei nº 15.270/2025",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm",
+   "consultedOn": "2026-12-22",
+   "publishedOn": "2025-11-26"
+  },
+  "carne": {
+   "title": "gov.br — Apurar o Carnê-Leão",
+   "url": "https://www.gov.br/pt-br/servicos/apurar-carne-leao",
+   "consultedOn": "2026-12-22"
+  },
+  "pagar": {
+   "title": "Receita Federal — Pagamento do Carnê-Leão",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/carne-leao/pagar",
+   "consultedOn": "2026-12-22"
+  },
+  "aliquotas": {
+   "title": "Receita Federal — Ganho de capital: alíquotas",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/ganhos-de-capital/aliquotas",
+   "consultedOn": "2026-12-22"
+  },
+  "isentos": {
+   "title": "Receita Federal — Ganho de capital: operações não sujeitas",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/ganhos-de-capital/operacoes-nao-sujeitas",
+   "consultedOn": "2026-12-22"
+  },
+  "pix": {
+   "title": "Receita Federal — Orientação sobre Pix e tributação",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/janeiro/receita-federal-orienta-a-populacao-sobre-fake-news-envolvendo-pix-e-tributacao",
+   "consultedOn": "2026-12-22"
+  },
+  "golpe": {
+   "title": "Receita Federal — Golpe da cobrança de taxa sobre Pix",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/janeiro/receita-federal-alerta-cuidado-com-o-201cgolpe-da-cobranca-de-taxa-sobre-pix201d",
+   "consultedOn": "2026-12-22"
+  },
+  "cnpjpf": {
+   "title": "Receita Federal — Guia CNPJ para Pessoas Físicas, versão 1.2",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica/cnpj_para_pessoas_fisicas_guia_perguntas_respostas_1.2.pdf",
+   "consultedOn": "2026-12-22"
+  }
+ },
+ "categories": [
+  {
+   "id": "pix",
+   "title": "Pix e movimentações",
+   "description": "O que o Pix tem a ver com imposto",
+   "icon": "ic_nav_financial"
+  },
+  {
+   "id": "renda",
+   "title": "Rendas tributáveis",
+   "description": "O que paga e o que não paga imposto",
+   "icon": "ic_report"
+  },
+  {
+   "id": "ir",
+   "title": "Imposto de Renda",
+   "description": "A declaração de todo ano",
+   "icon": "ic_document"
+  },
+  {
+   "id": "carneleao",
+   "title": "Carnê-Leão",
+   "description": "Imposto mensal de quem recebe de pessoas",
+   "icon": "ic_calendar"
+  },
+  {
+   "id": "contapropria",
+   "title": "Trabalho por conta própria",
+   "description": "Bicos, serviços e autônomos",
+   "icon": "ic_service"
+  },
+  {
+   "id": "alugueis",
+   "title": "Aluguéis",
+   "description": "Quem recebe aluguel",
+   "icon": "ic_nav_home"
+  },
+  {
+   "id": "venda",
+   "title": "Venda de bens",
+   "description": "Ganho de capital em casa, carro e outros",
+   "icon": "ic_sale"
+  },
+  {
+   "id": "deducoes",
+   "title": "Deduções e restituição",
+   "description": "O que diminui o imposto",
+   "icon": "ic_receipt"
+  },
+  {
+   "id": "reforma",
+   "title": "Reforma tributária e 2027",
+   "description": "O que muda para o CPF",
+   "icon": "ic_label"
+  }
+ ],
+ "synonyms": [
+  [
+   "imposto",
+   "tributo",
+   "taxa",
+   "cobrança"
+  ],
+  [
+   "pix",
+   "transferência",
+   "transferir"
+  ],
+  [
+   "declaração",
+   "declarar",
+   "irpf",
+   "leão"
+  ],
+  [
+   "aluguel",
+   "alugar",
+   "locação",
+   "inquilino"
+  ],
+  [
+   "vender",
+   "venda",
+   "vendi"
+  ],
+  [
+   "serviço",
+   "bico",
+   "freela",
+   "trabalho"
+  ],
+  [
+   "aposentado",
+   "aposentadoria",
+   "inss"
+  ],
+  [
+   "devolução",
+   "restituição"
+  ],
+  [
+   "prazo",
+   "vencimento",
+   "quando",
+   "data"
+  ],
+  [
+   "desconto",
+   "dedução",
+   "descontar",
+   "abater"
+  ],
+  [
+   "isento",
+   "isenção",
+   "dispensado"
+  ],
+  [
+   "casa",
+   "imóvel",
+   "apartamento",
+   "terreno"
+  ]
+ ],
+ "articles": [
+  {
+   "id": "pix-paga",
+   "category": "pix",
+   "question": "Receber Pix gera imposto?",
+   "shortAnswer": "Não. O Pix é só o jeito de o dinheiro chegar.",
+   "detail": "A Receita Federal afirma que não existe imposto sobre Pix nem sobre movimentar dinheiro. O que pode pagar imposto é a renda, como salário, serviço ou aluguel, recebida por Pix, em dinheiro ou de outra forma.",
+   "whatToDo": [
+    "Anote de onde veio cada valor.",
+    "Olhe para a origem do dinheiro, não para o Pix."
+   ],
+   "who": "Todas as pessoas",
+   "source": "pix",
+   "link": {
+    "label": "Ler a orientação da Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/janeiro/receita-federal-orienta-a-populacao-sobre-fake-news-envolvendo-pix-e-tributacao"
+   },
+   "keywords": [
+    "pix",
+    "transferência",
+    "taxa",
+    "cobrança"
+   ],
+   "year": 2026,
+   "action": "CPF_SIMULATOR",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "pix-5mil",
+   "category": "pix",
+   "question": "Se eu movimentar mais de R$ 5 mil, pago imposto?",
+   "shortAnswer": "Não. Movimentar um valor não cria imposto.",
+   "detail": "Bancos e instituições de pagamento informam à Receita só os totais do mês acima dos limites da regra, sem mostrar cada Pix nem para quem foi. Isso não é cobrança.",
+   "whatToDo": [
+    "Não pague ninguém que cobre taxa por movimentação.",
+    "Guarde comprovantes da origem de valores altos."
+   ],
+   "who": "Todas as pessoas",
+   "source": "pix",
+   "link": {
+    "label": "Ler a orientação da Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/janeiro/receita-federal-orienta-a-populacao-sobre-fake-news-envolvendo-pix-e-tributacao"
+   },
+   "keywords": [
+    "cinco mil",
+    "movimentação",
+    "banco",
+    "monitorar"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "pix-golpe",
+   "category": "pix",
+   "question": "Recebi uma cobrança de imposto sobre Pix. É verdade?",
+   "shortAnswer": "É golpe. Essa cobrança não existe.",
+   "detail": "Golpistas usam o nome, as cores e os símbolos da Receita Federal para assustar e pedir dinheiro.",
+   "whatToDo": [
+    "Não clique em links e não pague.",
+    "Não passe senhas nem dados do banco.",
+    "Na dúvida, entre no site da Receita digitando o endereço."
+   ],
+   "who": "Todas as pessoas",
+   "source": "golpe",
+   "link": {
+    "label": "Ler o alerta da Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/janeiro/receita-federal-alerta-cuidado-com-o-201cgolpe-da-cobranca-de-taxa-sobre-pix201d"
+   },
+   "keywords": [
+    "golpe",
+    "taxa",
+    "cobrança",
+    "mensagem",
+    "fraude"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "transferencia-propria",
+   "category": "pix",
+   "question": "Transferir entre minhas contas paga imposto?",
+   "shortAnswer": "Não. O dinheiro continua sendo seu.",
+   "detail": "Passar dinheiro de uma conta sua para outra não é renda nova. No Lastro, marque como transferência entre minhas contas para não contar como entrada nem gasto.",
+   "whatToDo": [
+    "Classifique como transferência entre minhas contas."
+   ],
+   "who": "Quem tem mais de uma conta",
+   "source": "pix",
+   "link": {
+    "label": "Ler a orientação da Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/janeiro/receita-federal-orienta-a-populacao-sobre-fake-news-envolvendo-pix-e-tributacao"
+   },
+   "keywords": [
+    "minha conta",
+    "poupança",
+    "entre contas"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "o-que-e-renda",
+   "category": "renda",
+   "question": "O que conta como renda tributável?",
+   "shortAnswer": "É o ganho que entra no cálculo do imposto, como salário, serviço e aluguel.",
+   "detail": "Nem tudo que entra é renda. Empréstimo e transferência entre suas contas, por exemplo, não são ganho. E parte da renda é isenta por lei.",
+   "whatToDo": [
+    "Separe o que é ganho do que é só movimentação.",
+    "No Lastro, classifique cada entrada."
+   ],
+   "who": "Quem recebe qualquer valor",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o manual da Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf"
+   },
+   "keywords": [
+    "tributável",
+    "rendimento",
+    "ganho"
+   ],
+   "year": 2026,
+   "action": "CPF_SIMULATOR",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "isentos",
+   "category": "renda",
+   "question": "Quais valores são isentos?",
+   "shortAnswer": "Alguns exemplos: rendimento da poupança, FGTS e pensão alimentícia.",
+   "detail": "Também são isentas a indenização por demissão até o limite da lei e a bolsa de estudos que seja doação. Isento não quer dizer que nunca precisa aparecer: quem faz a declaração informa esses valores na parte de isentos.",
+   "whatToDo": [
+    "Guarde os comprovantes.",
+    "Se você declara, informe na ficha de rendimentos isentos."
+   ],
+   "who": "Quem recebeu esses valores",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o manual da Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf"
+   },
+   "keywords": [
+    "isento",
+    "poupança",
+    "fgts",
+    "indenização",
+    "bolsa"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "exclusiva",
+   "category": "renda",
+   "question": "O que é tributação exclusiva na fonte?",
+   "shortAnswer": "É o imposto já descontado antes de você receber, e que não volta para a conta do ano.",
+   "detail": "Acontece com o 13º salário e com muitas aplicações financeiras. Quem faz a declaração informa esses valores numa parte separada.",
+   "whatToDo": [
+    "Peça o informe de rendimentos à empresa e ao banco.",
+    "Copie os valores como estão no informe."
+   ],
+   "who": "Quem recebe 13º ou tem aplicações",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o manual da Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf"
+   },
+   "keywords": [
+    "13º",
+    "décimo terceiro",
+    "aplicação",
+    "investimento",
+    "rendimento"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "emprestimo",
+   "category": "renda",
+   "question": "Peguei dinheiro emprestado. Pago imposto?",
+   "shortAnswer": "Não sobre o valor emprestado: ele precisa ser devolvido.",
+   "detail": "Quem emprestou também não tem renda ao receber de volta o que era seu. Mas os juros recebidos de outra pessoa são renda e entram no Carnê-Leão.",
+   "whatToDo": [
+    "Guarde um documento ou conversa que mostre o empréstimo.",
+    "Quem declara deve informar empréstimos de valor alto."
+   ],
+   "who": "Quem pegou ou emprestou dinheiro",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o manual da Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf"
+   },
+   "keywords": [
+    "empréstimo",
+    "emprestei",
+    "juros"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "reembolso",
+   "category": "renda",
+   "question": "Recebi um reembolso. É renda?",
+   "shortAnswer": "Depende. Só não é renda quando devolve um gasto comprovado, no valor exato.",
+   "detail": "Exemplo: você comprou algo para outra pessoa e ela devolveu o mesmo valor. Já o valor que faz parte do pagamento pelo seu serviço é renda, mesmo que chamem de reembolso. Também merecem cuidado o adiantamento sem prestação de contas e o valor maior que o gasto.",
+   "whatToDo": [
+    "Guarde a nota do gasto e o comprovante da devolução.",
+    "Se veio junto com pagamento de serviço, ou se sobrou dinheiro, fale com um contador."
+   ],
+   "who": "Quem recebeu dinheiro de volta por um gasto",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o manual da Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf"
+   },
+   "keywords": [
+    "reembolso",
+    "ressarcimento",
+    "devolução",
+    "adiantamento",
+    "gasto"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "doacao",
+   "category": "renda",
+   "question": "Recebi uma doação ou herança. Pago Imposto de Renda?",
+   "shortAnswer": "O valor recebido é isento do Imposto de Renda.",
+   "detail": "Existe outro imposto, do estado, sobre doações e heranças. As regras e os valores mudam de um estado para outro.",
+   "whatToDo": [
+    "Consulte a Secretaria da Fazenda do seu estado.",
+    "Quem declara informa na ficha de rendimentos isentos."
+   ],
+   "who": "Quem recebeu doação ou herança",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o manual da Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf"
+   },
+   "keywords": [
+    "doação",
+    "herança",
+    "presente",
+    "itcmd"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "pensao",
+   "category": "renda",
+   "question": "Pensão alimentícia paga imposto?",
+   "shortAnswer": "Não. Quem recebe não paga Imposto de Renda sobre ela.",
+   "detail": "O Supremo Tribunal Federal decidiu isso (ADI 5.422). Vale para a pensão da família fixada pela Justiça, por acordo aprovado pela Justiça ou por escritura pública.",
+   "whatToDo": [
+    "Guarde a decisão, o acordo ou a escritura.",
+    "Quem declara informa como rendimento isento."
+   ],
+   "who": "Quem recebe pensão alimentícia",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o manual da Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf"
+   },
+   "keywords": [
+    "pensão",
+    "alimentos",
+    "filho"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "aposentado",
+   "category": "renda",
+   "question": "Aposentado com 65 anos ou mais paga menos?",
+   "shortAnswer": "Sim. Uma parte da aposentadoria é isenta: {irpf:idoso} por mês.",
+   "detail": "A parte isenta vale uma vez só, mesmo que a pessoa receba de mais de um lugar. O que passar disso segue a tabela normal.",
+   "whatToDo": [
+    "Confira se o informe do INSS já separa a parte isenta.",
+    "Se recebe de dois lugares, some tudo antes de usar a isenção."
+   ],
+   "who": "Aposentados e pensionistas com 65 anos ou mais",
+   "source": "tabela",
+   "link": {
+    "label": "Ver a tabela oficial",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026"
+   },
+   "keywords": [
+    "aposentadoria",
+    "idoso",
+    "65",
+    "inss"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "isencao-5mil",
+   "category": "ir",
+   "question": "Quem ganha até R$ 5 mil paga Imposto de Renda?",
+   "shortAnswer": "Desde janeiro de 2026, o imposto do mês fica zerado para renda tributável de até {irpf:zero}.",
+   "detail": "De {irpf:zero} a {irpf:fim} o desconto vai diminuindo. Acima disso, vale a tabela normal. A conta usa a renda tributável do mês, não tudo o que passou pela conta.",
+   "whatToDo": [
+    "Use o simulador do Lastro para ter uma ideia.",
+    "Tem mais de uma renda? A soma do ano pode dar imposto na declaração."
+   ],
+   "who": "Quem tem renda tributável",
+   "source": "lei15270",
+   "link": {
+    "label": "Ver a tabela oficial",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026"
+   },
+   "keywords": [
+    "isenção",
+    "cinco mil",
+    "salário",
+    "desconto"
+   ],
+   "year": 2026,
+   "validFrom": "2026-01-01",
+   "action": "CPF_SIMULATOR",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "tabela-mensal",
+   "category": "ir",
+   "question": "Como é a tabela do Imposto de Renda?",
+   "shortAnswer": "Ela tem faixas: quanto maior a renda, maior a parte que paga.",
+   "detail": "Em 2026, a primeira faixa, até {irpf:isento} por mês, não paga nada. As outras vão de 7,5% a 27,5%. Cada porcentagem vale só para a parte da renda que está naquela faixa.",
+   "whatToDo": [
+    "Nunca multiplique tudo o que você recebeu por uma porcentagem só.",
+    "Use o simulador para fazer a conta por faixas."
+   ],
+   "who": "Quem tem renda tributável",
+   "source": "tabela",
+   "link": {
+    "label": "Ver a tabela oficial",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026"
+   },
+   "keywords": [
+    "faixa",
+    "alíquota",
+    "porcentagem",
+    "27,5"
+   ],
+   "year": 2026,
+   "validFrom": "2026-01-01",
+   "action": "CPF_SIMULATOR",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "quem-declara",
+   "category": "ir",
+   "question": "Quem precisou declarar em 2026?",
+   "shortAnswer": "Quem teve em 2025 renda tributável acima de R$ 35.584,00 ou entrou em outra das regras.",
+   "detail": "Outros casos: mais de R$ 200 mil em rendimentos isentos ou já tributados na fonte; bens acima de R$ 800 mil; ganho com venda de bens que paga imposto; vendas em bolsa acima de R$ 40 mil ou com ganho tributável; e atividade rural acima de R$ 177.920,00. Há outros casos, como bens e aplicações no exterior.",
+   "whatToDo": [
+    "Confira a lista completa na Receita.",
+    "Basta entrar em um dos casos para precisar declarar."
+   ],
+   "who": "Quem mora no Brasil",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o Meu Imposto de Renda",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda"
+   },
+   "keywords": [
+    "obrigado",
+    "declarar",
+    "declaração",
+    "precisa"
+   ],
+   "year": 2026,
+   "deadline": "O prazo de 2026 foi de 23 de março a 29 de maio.",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-03-01"
+  },
+  {
+   "id": "declara-2027",
+   "category": "ir",
+   "question": "Quem vai precisar declarar em 2027?",
+   "shortAnswer": "As regras de 2027 ainda não foram publicadas.",
+   "detail": "A declaração de 2027 vai mostrar o que você recebeu em 2026. A Receita costuma publicar as regras no começo do ano. Em 2026, saíram em março.",
+   "whatToDo": [
+    "Guarde desde já informes, recibos e comprovantes de 2026.",
+    "Não conte com os valores de 2026 para saber se está dispensado."
+   ],
+   "who": "Quem recebeu renda em 2026",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o Meu Imposto de Renda",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda"
+   },
+   "keywords": [
+    "2027",
+    "prazo",
+    "próxima",
+    "declaração"
+   ],
+   "year": 2027,
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-03-01"
+  },
+  {
+   "id": "mei-declara",
+   "category": "ir",
+   "question": "Sou MEI. Preciso declarar também no CPF?",
+   "shortAnswer": "Depende. Ser MEI não obriga sozinho, mas a sua renda pode obrigar.",
+   "detail": "A declaração do MEI é da empresa. A do CPF é outra, e segue as regras da pessoa física: renda, bens e outros casos.",
+   "whatToDo": [
+    "Entregue a declaração anual do MEI.",
+    "Veja se o seu CPF entra em alguma regra para declarar."
+   ],
+   "who": "MEI e sócios de empresa",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o Meu Imposto de Renda",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda"
+   },
+   "keywords": [
+    "mei",
+    "empresa",
+    "sócio",
+    "dasn"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "atraso",
+   "category": "ir",
+   "question": "Perdi o prazo da declaração. E agora?",
+   "shortAnswer": "Entregue assim que puder. Há multa a partir de R$ 165,74.",
+   "detail": "Se houver imposto devido, a multa é de 1% por mês de atraso, com mínimo de R$ 165,74 e máximo de 20% do imposto. Quem não era obrigado não paga essa multa.",
+   "whatToDo": [
+    "Envie a declaração em atraso pelo Meu Imposto de Renda.",
+    "Pague a guia da multa que aparece depois do envio."
+   ],
+   "who": "Quem era obrigado e não entregou",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o Meu Imposto de Renda",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda"
+   },
+   "keywords": [
+    "multa",
+    "atrasado",
+    "esqueci",
+    "prazo"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-03-01"
+  },
+  {
+   "id": "carne-o-que-e",
+   "category": "carneleao",
+   "question": "O que é o Carnê-Leão?",
+   "shortAnswer": "É o Imposto de Renda pago por mês por quem recebe de pessoas ou do exterior.",
+   "detail": "Quando uma empresa brasileira paga você, ela mesma desconta o imposto. Quando quem paga é uma pessoa ou alguém de outro país, mesmo que seja uma empresa estrangeira, ninguém desconta aqui: é você quem calcula. Se a conta der zero, não há o que pagar naquele mês.",
+   "whatToDo": [
+    "Some o que recebeu de pessoas no mês.",
+    "Faça a conta no Carnê-Leão oficial."
+   ],
+   "who": "Quem mora no Brasil e recebe de pessoas ou do exterior",
+   "source": "carne",
+   "link": {
+    "label": "Abrir o Carnê-Leão no gov.br",
+    "url": "https://www.gov.br/pt-br/servicos/apurar-carne-leao"
+   },
+   "keywords": [
+    "carnê",
+    "leão",
+    "mensal"
+   ],
+   "year": 2026,
+   "action": "CPF_SIMULATOR",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "carne-quem",
+   "category": "carneleao",
+   "question": "Quem precisa pagar o Carnê-Leão?",
+   "shortAnswer": "Quem recebeu serviço ou aluguel de pessoas, ou renda do exterior, e teve imposto na conta do mês.",
+   "detail": "Salário e valores pagos por empresa não entram, porque a empresa já cuida do desconto. Venda de bens também não entra: tem regra própria.",
+   "whatToDo": [
+    "Separe o que veio de pessoas do que veio de empresas.",
+    "Use o simulador para saber se vale fazer a conta oficial."
+   ],
+   "who": "Autônomos, quem aluga imóvel para pessoas e quem recebe do exterior",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o Carnê-Leão no gov.br",
+    "url": "https://www.gov.br/pt-br/servicos/apurar-carne-leao"
+   },
+   "keywords": [
+    "autônomo",
+    "obrigado",
+    "pessoa física"
+   ],
+   "year": 2026,
+   "action": "CPF_SIMULATOR",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "carne-quando",
+   "category": "carneleao",
+   "question": "Quando pago o Carnê-Leão?",
+   "shortAnswer": "Até o último dia útil do mês seguinte ao que você recebeu.",
+   "detail": "Exemplo: o que entrou em março é pago até o último dia útil de abril. A guia (Darf) usa o código 0190.",
+   "whatToDo": [
+    "Gere a guia no Carnê-Leão oficial.",
+    "Guarde o comprovante: o valor é descontado na declaração do ano."
+   ],
+   "who": "Quem teve imposto a pagar no mês",
+   "source": "pagar",
+   "link": {
+    "label": "Abrir o Carnê-Leão no gov.br",
+    "url": "https://www.gov.br/pt-br/servicos/apurar-carne-leao"
+   },
+   "keywords": [
+    "vencimento",
+    "prazo",
+    "darf",
+    "0190",
+    "guia"
+   ],
+   "year": 2026,
+   "deadline": "Último dia útil do mês seguinte ao recebimento.",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "carne-desconto",
+   "category": "carneleao",
+   "question": "O que posso descontar no Carnê-Leão?",
+   "shortAnswer": "INSS, dependentes, pensão alimentícia paga e despesas do trabalho anotadas no livro-caixa.",
+   "detail": "Ou, no lugar de tudo isso, o desconto simplificado de {irpf:simplificado} por mês, sem comprovar nada. Vale o que for melhor para você. Cada dependente desconta {irpf:dependente} por mês.",
+   "whatToDo": [
+    "Compare as duas formas: o simulador do Lastro faz isso.",
+    "Guarde recibos se usar os descontos comprovados."
+   ],
+   "who": "Quem calcula o Carnê-Leão",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o Carnê-Leão no gov.br",
+    "url": "https://www.gov.br/pt-br/servicos/apurar-carne-leao"
+   },
+   "keywords": [
+    "dedução",
+    "dependente",
+    "simplificado",
+    "livro-caixa"
+   ],
+   "year": 2026,
+   "action": "CPF_SIMULATOR",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "carne-5mil",
+   "category": "carneleao",
+   "question": "A isenção de R$ 5 mil vale no Carnê-Leão?",
+   "shortAnswer": "Sim. Desde janeiro de 2026 a redução também vale para ele.",
+   "detail": "A redução mensal atende quem tem renda tributável de até {irpf:fim}. Até {irpf:zero}, o imposto do mês fica zerado. A conta usa a renda antes de tirar INSS, dependentes e gastos do trabalho. No aluguel, usa o valor depois de tirar IPTU, condomínio e imobiliária pagos por você.",
+   "whatToDo": [
+    "Some a renda tributável do mês que entra no Carnê-Leão.",
+    "Use o simulador para comparar."
+   ],
+   "who": "Quem recebe de pessoas",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o Carnê-Leão no gov.br",
+    "url": "https://www.gov.br/pt-br/servicos/apurar-carne-leao"
+   },
+   "keywords": [
+    "isenção",
+    "cinco mil",
+    "redução"
+   ],
+   "year": 2026,
+   "validFrom": "2026-01-01",
+   "action": "CPF_SIMULATOR",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "bico",
+   "category": "contapropria",
+   "question": "Faço bicos. Preciso pagar imposto?",
+   "shortAnswer": "Depende de quanto recebe e de quem paga.",
+   "detail": "Serviço é renda. Se quem paga são pessoas, a conta é a do Carnê-Leão. Em 2026, até {irpf:zero} de renda tributável no mês o imposto fica zerado. Se quem paga é empresa, ela desconta quando for o caso.",
+   "whatToDo": [
+    "Anote cada serviço e quem pagou.",
+    "Trabalha sempre? Veja se vale a pena ser MEI."
+   ],
+   "who": "Quem trabalha por conta própria",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o Carnê-Leão no gov.br",
+    "url": "https://www.gov.br/pt-br/servicos/apurar-carne-leao"
+   },
+   "keywords": [
+    "bico",
+    "freela",
+    "diarista",
+    "serviço",
+    "autônomo"
+   ],
+   "year": 2026,
+   "action": "CPF_SIMULATOR",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "livro-caixa",
+   "category": "contapropria",
+   "question": "Posso descontar os gastos do meu trabalho?",
+   "shortAnswer": "Sim, os gastos necessários para o serviço, anotados no livro-caixa.",
+   "detail": "Por exemplo, material e aluguel do local de trabalho. O desconto não pode passar do que você recebeu de serviço no mês. O que sobrar passa para os meses seguintes, até dezembro.",
+   "whatToDo": [
+    "Guarde notas e recibos.",
+    "Não misture gastos da casa com gastos do trabalho."
+   ],
+   "who": "Quem trabalha sem carteira assinada, por conta própria",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o Carnê-Leão no gov.br",
+    "url": "https://www.gov.br/pt-br/servicos/apurar-carne-leao"
+   },
+   "keywords": [
+    "despesa",
+    "material",
+    "gasto",
+    "recibo"
+   ],
+   "year": 2026,
+   "action": "CPF_SIMULATOR",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "motorista",
+   "category": "contapropria",
+   "question": "Sou motorista ou entregador. Tudo que recebo é renda?",
+   "shortAnswer": "Não. Para transporte, só uma parte entra na conta.",
+   "detail": "No transporte de passageiros, a renda tributável é de no mínimo 60% do valor recebido. No transporte de carga, no mínimo 10%. O simulador do Lastro não faz essa conta.",
+   "whatToDo": [
+    "Use o Carnê-Leão oficial, que tem opção para transporte.",
+    "Na dúvida, fale com um contador."
+   ],
+   "who": "Motoristas e transportadores autônomos",
+   "source": "carne",
+   "link": {
+    "label": "Abrir o Carnê-Leão no gov.br",
+    "url": "https://www.gov.br/pt-br/servicos/apurar-carne-leao"
+   },
+   "keywords": [
+    "uber",
+    "aplicativo",
+    "taxista",
+    "frete",
+    "entregador"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "autonomo-ou-mei",
+   "category": "contapropria",
+   "question": "É melhor ser autônomo ou MEI?",
+   "shortAnswer": "Depende da atividade, de quanto você recebe e de quem contrata você.",
+   "detail": "O MEI paga um valor fixo por mês e pode emitir nota. O autônomo paga conforme a renda. Nem toda profissão pode ser MEI, e existe limite de faturamento.",
+   "whatToDo": [
+    "Veja se sua atividade está na lista do MEI.",
+    "No Lastro, conheça o ambiente MEI / Empresa."
+   ],
+   "who": "Quem trabalha por conta própria",
+   "source": "cnpjpf",
+   "link": {
+    "label": "Ver o Portal do Empreendedor",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor"
+   },
+   "keywords": [
+    "mei",
+    "cnpj",
+    "formalizar"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "aluguel-paga",
+   "category": "alugueis",
+   "question": "Recebo aluguel. Pago imposto?",
+   "shortAnswer": "Aluguel é renda tributável. Se há imposto a pagar, depende do valor.",
+   "detail": "Se o inquilino é uma pessoa, a conta mensal é a do Carnê-Leão. Se é uma empresa, ela desconta o imposto antes de pagar você. Nos dois casos, o valor entra na declaração do ano, se você declarar.",
+   "whatToDo": [
+    "Some todos os aluguéis recebidos de pessoas no mês.",
+    "Faça a simulação."
+   ],
+   "who": "Quem recebe aluguel",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o Carnê-Leão no gov.br",
+    "url": "https://www.gov.br/pt-br/servicos/apurar-carne-leao"
+   },
+   "keywords": [
+    "inquilino",
+    "casa",
+    "imóvel",
+    "locação"
+   ],
+   "year": 2026,
+   "action": "CPF_SIMULATOR",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "aluguel-desconto",
+   "category": "alugueis",
+   "question": "O que posso descontar do aluguel?",
+   "shortAnswer": "IPTU e taxas, condomínio e o que você paga para cobrar o aluguel, como a imobiliária.",
+   "detail": "Só vale se foi você, e não o inquilino, quem pagou. A comissão de plataformas de aluguel por temporada também pode ser descontada.",
+   "whatToDo": [
+    "Guarde os comprovantes.",
+    "Não desconte o que o inquilino pagou."
+   ],
+   "who": "Quem paga essas despesas do imóvel alugado",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o Carnê-Leão no gov.br",
+    "url": "https://www.gov.br/pt-br/servicos/apurar-carne-leao"
+   },
+   "keywords": [
+    "iptu",
+    "condomínio",
+    "imobiliária",
+    "comissão",
+    "airbnb"
+   ],
+   "year": 2026,
+   "action": "CPF_SIMULATOR",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "aluguel-atrasado",
+   "category": "alugueis",
+   "question": "Recebi aluguéis atrasados de uma vez. Como fica?",
+   "shortAnswer": "Conta tudo no mês em que o dinheiro entrou.",
+   "detail": "Multa e juros pagos pelo inquilino por atraso também entram na conta.",
+   "whatToDo": [
+    "Some o valor total no mês do recebimento."
+   ],
+   "who": "Quem recebeu aluguel acumulado",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o Carnê-Leão no gov.br",
+    "url": "https://www.gov.br/pt-br/servicos/apurar-carne-leao"
+   },
+   "keywords": [
+    "atraso",
+    "acumulado",
+    "multa",
+    "adiantado"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "ganho-o-que-e",
+   "category": "venda",
+   "question": "O que é ganho de capital?",
+   "shortAnswer": "É o lucro ao vender um bem por mais do que ele custou.",
+   "detail": "O imposto é sobre o lucro, não sobre o valor da venda. Para lucro de até R$ 5 milhões, a porcentagem é 15%. Acima disso, aumenta por faixas até 22,5%.",
+   "whatToDo": [
+    "Tenha em mãos o valor de compra e o de venda.",
+    "Calcule no programa oficial de ganho de capital."
+   ],
+   "who": "Quem vendeu bens com lucro",
+   "source": "aliquotas",
+   "link": {
+    "label": "Ver Ganho de Capital na Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/ganhos-de-capital"
+   },
+   "keywords": [
+    "lucro",
+    "venda",
+    "vender",
+    "15%"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "ganho-isento",
+   "category": "venda",
+   "question": "Vendi algo usado. Pago imposto?",
+   "shortAnswer": "Em geral não, se vendeu até R$ 35 mil no mês em bens do mesmo tipo.",
+   "detail": "Para ações vendidas fora da bolsa, o limite é R$ 20 mil. Se vendeu sem lucro, não há imposto. Vender sempre, como comércio, é outra situação: pode ser caso de abrir empresa ou MEI.",
+   "whatToDo": [
+    "Some as vendas do mesmo tipo de bem no mês.",
+    "Guarde o comprovante da compra."
+   ],
+   "who": "Quem vende bens próprios",
+   "source": "isentos",
+   "link": {
+    "label": "Ver Ganho de Capital na Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/ganhos-de-capital"
+   },
+   "keywords": [
+    "carro",
+    "moto",
+    "usado",
+    "35 mil",
+    "olx"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "ganho-imovel",
+   "category": "venda",
+   "question": "Vendi minha casa. Pago imposto?",
+   "shortAnswer": "Pode não pagar. Há duas isenções muito comuns.",
+   "detail": "Primeira: era seu único imóvel, foi vendido por até R$ 440 mil e você não vendeu outro nos últimos 5 anos. Segunda: vendeu imóvel residencial e usou o dinheiro para comprar outro no Brasil em até 180 dias. Esta só pode ser usada uma vez a cada 5 anos.",
+   "whatToDo": [
+    "Confira se você cumpre todas as condições.",
+    "Venda de imóvel envolve valores altos: consulte um contador."
+   ],
+   "who": "Quem vendeu imóvel",
+   "source": "manual",
+   "link": {
+    "label": "Ver Ganho de Capital na Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/ganhos-de-capital"
+   },
+   "keywords": [
+    "casa",
+    "apartamento",
+    "terreno",
+    "imóvel",
+    "440"
+   ],
+   "year": 2026,
+   "deadline": "A compra do outro imóvel precisa ocorrer em até 180 dias do contrato de venda.",
+   "updatedOn": "2026-12-22"
+  },
+  {
+   "id": "deducoes",
+   "category": "deducoes",
+   "question": "O que diminui o imposto na declaração?",
+   "shortAnswer": "Saúde, estudo, dependentes, INSS e pensão alimentícia paga, entre outros.",
+   "detail": "Estudo tem limite de {irpf:instrucao} por pessoa no ano, e cada dependente desconta {irpf:dependenteAnual}. Gasto com saúde não tem limite, mas precisa de comprovante. Curso livre, como idioma, não entra.",
+   "whatToDo": [
+    "Junte os recibos com nome e CPF ou CNPJ de quem recebeu.",
+    "Nunca declare gasto que não existiu."
+   ],
+   "who": "Quem faz a declaração completa",
+   "source": "tabela",
+   "link": {
+    "label": "Abrir o Meu Imposto de Renda",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda"
+   },
+   "keywords": [
+    "médico",
+    "escola",
+    "faculdade",
+    "plano de saúde",
+    "dependente"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "simplificado",
+   "category": "deducoes",
+   "question": "O que é o desconto simplificado?",
+   "shortAnswer": "É um desconto de 20% da renda tributável, sem precisar de recibos.",
+   "detail": "Ele substitui todos os outros descontos. Para a renda de 2026, declarada em 2027, o limite é {irpf:simplificadoAnual}. O programa da Receita mostra qual opção é melhor.",
+   "whatToDo": [
+    "Preencha tudo e compare as duas opções antes de enviar."
+   ],
+   "who": "Quem faz a declaração",
+   "source": "tabela",
+   "link": {
+    "label": "Abrir o Meu Imposto de Renda",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda"
+   },
+   "keywords": [
+    "20%",
+    "simplificada",
+    "completa",
+    "modelo"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "restituicao",
+   "category": "deducoes",
+   "question": "O que é a restituição?",
+   "shortAnswer": "É a devolução do imposto que você pagou a mais no ano.",
+   "detail": "Tem prioridade quem tem 80 anos ou mais, depois 60 anos ou mais, pessoa com deficiência ou doença grave e professores. Em seguida, quem usa a declaração pré-preenchida ou recebe por Pix com a chave CPF.",
+   "whatToDo": [
+    "Consulte no Meu Imposto de Renda.",
+    "A Receita não pede pagamento para liberar restituição."
+   ],
+   "who": "Quem pagou imposto a mais",
+   "source": "manual",
+   "link": {
+    "label": "Abrir o Meu Imposto de Renda",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda"
+   },
+   "keywords": [
+    "devolução",
+    "receber",
+    "lote",
+    "malha"
+   ],
+   "year": 2026,
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-03-01"
+  },
+  {
+   "id": "reforma-cpf",
+   "category": "reforma",
+   "question": "A reforma tributária cria imposto para quem só tem CPF?",
+   "shortAnswer": "Não para quem só tem salário, aposentadoria ou usa Pix.",
+   "detail": "A reforma muda os impostos sobre venda de produtos e serviços (CBS e IBS). O Imposto de Renda é outro imposto e continua com regras próprias.",
+   "whatToDo": [
+    "Não pague nenhuma cobrança com esse argumento sem conferir na Receita."
+   ],
+   "who": "Todas as pessoas",
+   "source": "cnpjpf",
+   "link": {
+    "label": "Abrir o guia da Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica/cnpj_para_pessoas_fisicas_guia_perguntas_respostas_1.2.pdf"
+   },
+   "keywords": [
+    "reforma",
+    "cbs",
+    "ibs",
+    "novo imposto"
+   ],
+   "year": 2027,
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "reforma-aluguel",
+   "category": "reforma",
+   "question": "Quem aluga imóvel vai pagar os novos impostos?",
+   "shortAnswer": "Só quem aluga 4 ou mais imóveis e também recebe mais de R$ 260,5 mil por ano.",
+   "detail": "As duas condições precisam acontecer juntas. O valor é a referência atualizada até outubro de 2026. Para 2027, a Receita olha os aluguéis de 2026. Atenção: com 4 ou mais imóveis e aluguéis mais de 20% acima do limite, a mudança vale já no mesmo ano. Quem não entra continua só com o Imposto de Renda.",
+   "whatToDo": [
+    "Conte seus imóveis alugados e some os aluguéis do ano.",
+    "Se passou das duas marcas, procure um contador."
+   ],
+   "who": "Quem aluga imóveis no CPF",
+   "source": "cnpjpf",
+   "link": {
+    "label": "Abrir o guia da Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica/cnpj_para_pessoas_fisicas_guia_perguntas_respostas_1.2.pdf"
+   },
+   "keywords": [
+    "aluguel",
+    "cbs",
+    "ibs",
+    "240 mil"
+   ],
+   "year": 2027,
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "nano",
+   "category": "reforma",
+   "question": "O que é nanoempreendedor?",
+   "shortAnswer": "É quem trabalha por conta própria no CPF e recebe menos da metade do limite do MEI.",
+   "detail": "Para 2027, a Receita indica menos de R$ 55 mil por ano. Não pode ser MEI, e a atividade precisa estar na lista do MEI. Motorista e entregador de aplicativo contam só 25% do que recebem: de R$ 10.000,00, entram R$ 2.500,00. Em regra, não paga CBS nem IBS. O Imposto de Renda e o INSS são assuntos separados.",
+   "whatToDo": [
+    "Some o que recebeu no ano.",
+    "Veja se sua atividade está na lista do MEI."
+   ],
+   "who": "Autônomos com renda menor",
+   "source": "cnpjpf",
+   "link": {
+    "label": "Abrir o guia da Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica/cnpj_para_pessoas_fisicas_guia_perguntas_respostas_1.2.pdf"
+   },
+   "keywords": [
+    "autônomo",
+    "55 mil",
+    "informal"
+   ],
+   "year": 2027,
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "cnpj-cpf",
+   "category": "reforma",
+   "question": "Autônomo vai precisar de CNPJ em 2027?",
+   "shortAnswer": "A maioria dos pequenos não. Depende do caso.",
+   "detail": "A Receita diz que diaristas, manicures, eletricistas, ambulantes e pedreiros não precisam se inscrever quando se enquadram como nanoempreendedores. Quem for contribuinte da CBS e do IBS precisa. Esse CNPJ serve só para identificar a pessoa e não a transforma em empresa. O serviço está sendo liberado por etapas.",
+   "whatToDo": [
+    "Veja o guia da Receita antes de fazer qualquer cadastro.",
+    "O pedido é feito só no site oficial, com a conta gov.br."
+   ],
+   "who": "Quem trabalha por conta própria no CPF",
+   "source": "cnpjpf",
+   "link": {
+    "label": "Abrir o guia da Receita",
+    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica/cnpj_para_pessoas_fisicas_guia_perguntas_respostas_1.2.pdf"
+   },
+   "keywords": [
+    "cnpj",
+    "cadastro",
+    "profissional liberal"
+   ],
+   "year": 2027,
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "tabela-2027",
+   "category": "reforma",
+   "question": "A tabela do Imposto de Renda muda em 2027?",
+   "shortAnswer": "Até 22/12/2026 não encontramos tabela nova publicada.",
+   "detail": "A tabela atual vale desde janeiro de 2026 e continua até sair uma regra nova. O Lastro mostra a data da tabela que usa no simulador.",
+   "whatToDo": [
+    "Confirme na página oficial em janeiro.",
+    "Mantenha o Lastro atualizado."
+   ],
+   "who": "Quem tem renda tributável",
+   "source": "tabela",
+   "link": {
+    "label": "Ver a tabela oficial",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026"
+   },
+   "keywords": [
+    "tabela",
+    "2027",
+    "muda",
+    "correção"
+   ],
+   "year": 2027,
+   "action": "CPF_SIMULATOR",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  },
+  {
+   "id": "dividendos",
+   "category": "reforma",
+   "question": "Lucro recebido de empresa paga imposto?",
+   "shortAnswer": "Em geral, só há desconto quando passa de R$ 50 mil no mês, da mesma empresa.",
+   "detail": "Desde janeiro de 2026, acima disso a empresa desconta 10% do valor todo. Lucros de resultados até 2025 podem ficar de fora, se a distribuição foi aprovada até 31/12/2025 e o pagamento segue o que foi aprovado. Quem recebe mais de R$ 600 mil por ano, somando tudo, tem uma regra de imposto mínimo.",
+   "whatToDo": [
+    "Peça o informe à empresa.",
+    "Se passa desses valores, procure um contador."
+   ],
+   "who": "Sócios e acionistas",
+   "source": "lei15270",
+   "link": {
+    "label": "Ler a lei",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm"
+   },
+   "keywords": [
+    "dividendo",
+    "sócio",
+    "lucro",
+    "altas rendas"
+   ],
+   "year": 2026,
+   "validFrom": "2026-01-01",
+   "updatedOn": "2026-12-22",
+   "reviewOn": "2027-01-04"
+  }
+ ],
+ "mei2027": []
+}

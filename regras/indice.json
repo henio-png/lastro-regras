@@ -1,0 +1,13 @@
+{
+ "publicadoEm": "2026-12-22",
+ "arquivos": {
+  "mei": {
+   "versao": 2,
+   "sha256": "ab109d2c8c427b57ee61fba9186518fbffaedd6c2f60d937e87f3bda7d089230"
+  },
+  "cpf": {
+   "versao": 2,
+   "sha256": "f5cdba5bc7a23332344754943b16ca1a7f4db5ae58003dbf6ca92f0950318bb1"
+  }
+ }
+}
