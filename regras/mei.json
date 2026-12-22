@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 2,
+ "version": 3,
  "updatedOn": "2026-12-22",
  "sources": {
   "faq": {
@@ -79,6 +79,11 @@
    "url": "https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-perdao-do-mei",
    "consultedOn": "2026-12-22",
    "publishedOn": "2026-10-23"
+  },
+  "perdaoFazenda": {
+   "title": "Ministério da Fazenda — Perdão de dívidas do MEI será automático",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa",
+   "consultedOn": "2026-12-22"
   }
  },
  "categories": [
@@ -1128,8 +1133,8 @@
    "shortAnswer": "A parte do INSS, sim, se a guia venceu até 13/10/2026. O perdão vale em 1º de janeiro de 2027.",
    "detail": "É automático: não precisa pedir nem pagar ninguém. Vale mesmo se a dívida estiver parcelada, em Dívida Ativa ou se o CNPJ já foi fechado. Não entra o imposto do estado ou da cidade que vem na mesma guia. O que já foi pago não é devolvido. Quem discute a dívida na Justiça tem um procedimento próprio.",
    "whatToDo": [
-    "Consulte sua situação no Regularize e no Portal do Simples Nacional em janeiro.",
-    "Continua MEI? Pague em dia as próximas guias: atrasar nos 6 meses seguintes cancela o perdão.",
+    "Continua MEI? Pague em dia as guias de janeiro a junho de 2027, que vencem de 20 de fevereiro a 20 de julho. Atrasar cancela o perdão.",
+    "A partir de 10 de janeiro de 2027, confira no Regularize se a dívida foi baixada.",
     "Pergunte ao INSS (135) se os meses perdoados contam para a aposentadoria: isso ainda não foi definido.",
     "Desconfie de quem cobrar para fazer o pedido."
    ],
@@ -1137,8 +1142,8 @@
    "who": "Quem tem guias do MEI vencidas até 13/10/2026",
    "source": "perdao",
    "link": {
-    "label": "Ler as perguntas da Procuradoria",
-    "url": "https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-perdao-do-mei"
+    "label": "Ler a notícia da Fazenda",
+    "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa"
    },
    "keywords": [
     "perdão",
@@ -1841,8 +1846,8 @@
    "whatChanged": "Uma lei de 2026 cancela essas dívidas. O imposto do estado ou da cidade não entra.",
    "who": "Quem tem guias vencidas até 13/10/2026.",
    "when": "Automático, a partir de 1º de janeiro de 2027.",
-   "whatToDo": "Não pague ninguém para pedir. Se continua MEI, pague em dia as próximas guias: atrasar cancela o perdão.",
-   "source": "perdao",
+   "whatToDo": "Não pague ninguém para pedir. Se continua MEI, pague em dia as guias de janeiro a junho de 2027: atrasar cancela o perdão.",
+   "source": "perdaoFazenda",
    "validFrom": "2027-01-01",
    "articleId": "perdao",
    "updatedOn": "2026-12-22",
