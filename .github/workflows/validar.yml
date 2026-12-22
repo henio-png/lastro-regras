@@ -1,0 +1,26 @@
+name: Validar regras
+on:
+  push:
+    branches: [main]
+    paths: ["regras/**", "robo/**", ".github/workflows/validar.yml"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: regras
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --test robo/teste.mjs
+      - run: node robo/validar.mjs
+      - name: Publicar o índice
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "robo-lastro"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add regras/indice.json
+          git diff --cached --quiet || { git commit -m "Índice das regras"; git pull --rebase --quiet; git push --quiet; }
