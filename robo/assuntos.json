@@ -1,0 +1,13 @@
+{
+  "obs": "Palavras, sem acento, que tornam uma publicação interessante para o Lastro. Achar uma palavra não quer dizer que a regra mudou: alguém precisa ler.",
+  "assuntos": [
+    {"nome":"MEI","palavras":["mei","meis","microempreendedor","microempreendedores","simei","pgmei","dasn","dasn-simei","das-mei","nanoempreendedor"]},
+    {"nome":"Simples Nacional","palavras":["simples nacional","cgsn"]},
+    {"nome":"Imposto de Renda","palavras":["imposto de renda","imposto sobre a renda","irpf","carne-leao","carne leao","restituicao","ganho de capital","tabela progressiva"]},
+    {"nome":"Reforma tributária","palavras":["reforma tributaria","ibs","cbs"]},
+    {"nome":"Pix","palavras":["pix"]},
+    {"nome":"Salário mínimo e INSS","palavras":["salario minimo","salario-minimo","contribuicao previdenciaria"]},
+    {"nome":"Orçamento de 2027","palavras":["estima a receita e fixa a despesa","lei orcamentaria"]},
+    {"nome":"CNPJ de pessoa física","palavras":["cnpj tecnico","cnpj para pessoa fisica","cnpj para pessoas fisicas","cnpj da pessoa fisica"]}
+  ]
+}

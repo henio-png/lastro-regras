@@ -1,0 +1,12 @@
+[
+  {"id":"receita","nome":"Receita Federal: notícias","tipo":"rss","url":"https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias/RSS"},
+  {"id":"fazenda","nome":"Ministério da Fazenda: notícias","tipo":"links","url":"https://www.gov.br/fazenda/pt-br/assuntos/noticias","padrao":"^https://www\\.gov\\.br/fazenda/pt-br/assuntos/noticias/20\\d\\d/[a-z]+/"},
+  {"id":"simples","nome":"Portal do Simples Nacional: notícias (inclui o Comitê Gestor)","tipo":"links","url":"https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx","padrao":"NoticiaCompleta\\.aspx\\?id="},
+  {"id":"lcp","nome":"Planalto: leis complementares","tipo":"planalto","url":"https://www.planalto.gov.br/ccivil_03/leis/lcp/quadro_lcp.htm","padrao":"/lcp\\d+\\.htm$","maximo":15},
+  {"id":"leis","nome":"Planalto: leis do ano","tipo":"planalto","url":"https://www.planalto.gov.br/ccivil_03/_ato{periodo}/{ano}/lei/_leis{ano}.htm","padrao":"/L\\d+\\.htm$"},
+  {"id":"decretos","nome":"Planalto: decretos do ano","tipo":"planalto","url":"https://www.planalto.gov.br/ccivil_03/_ato{periodo}/{ano}/decreto/_decretos{ano}.htm","padrao":"/D\\d+\\.htm$"},
+  {"id":"tabela-ir","nome":"Receita Federal: tabela do Imposto de Renda de 2027","tipo":"existe","url":"https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2027","titulo":"A página da tabela do Imposto de Renda de 2027 foi publicada"},
+  {"id":"dou","nome":"Diário Oficial da União","tipo":"manual","url":"https://www.in.gov.br/leiturajornal","motivo":"O site não permite consulta automática. As leis e os decretos chegam pelas páginas do Planalto."},
+  {"id":"mpv","nome":"Planalto: medidas provisórias","tipo":"manual","url":"https://www4.planalto.gov.br/legislacao/portal-legis/legislacao-1/medidas-provisorias","motivo":"O endereço da lista não permite consulta automática."},
+  {"id":"memp","nome":"Ministério do Empreendedorismo e Portal do Empreendedor","tipo":"manual","url":"https://www.gov.br/memp/pt-br/assuntos/noticias","motivo":"A lista de notícias só aparece dentro do navegador."}
+]
