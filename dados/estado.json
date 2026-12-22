@@ -3,17 +3,20 @@
   "receita": {
    "ultimaConsulta": "2026-12-22",
    "ultimoSucesso": "2026-12-22",
-   "itens": 15
+   "itens": 15,
+   "erro": "sem conexão com o site"
   },
   "fazenda": {
    "ultimaConsulta": "2026-12-22",
    "ultimoSucesso": "2026-12-22",
-   "itens": 30
+   "itens": 30,
+   "erro": "sem conexão com o site"
   },
   "simples": {
    "ultimaConsulta": "2026-12-22",
    "ultimoSucesso": "2026-12-22",
-   "itens": 200
+   "itens": 200,
+   "erro": "sem conexão com o site"
   },
   "lcp": {
    "ultimaConsulta": "2026-12-22",
@@ -33,7 +36,8 @@
   "tabela-ir": {
    "ultimaConsulta": "2026-12-22",
    "ultimoSucesso": "2026-12-22",
-   "itens": 0
+   "itens": 0,
+   "erro": "sem conexão com o site"
   }
  },
  "vistos": {
