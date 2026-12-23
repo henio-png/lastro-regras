@@ -1,43 +1,39 @@
 {
  "fontes": {
   "receita": {
-   "ultimaConsulta": "2026-12-22",
-   "ultimoSucesso": "2026-12-22",
-   "itens": 15,
-   "erro": "sem conexão com o site"
+   "ultimaConsulta": "2026-12-23",
+   "ultimoSucesso": "2026-12-23",
+   "itens": 15
   },
   "fazenda": {
-   "ultimaConsulta": "2026-12-22",
-   "ultimoSucesso": "2026-12-22",
-   "itens": 30,
-   "erro": "sem conexão com o site"
+   "ultimaConsulta": "2026-12-23",
+   "ultimoSucesso": "2026-12-23",
+   "itens": 30
   },
   "simples": {
-   "ultimaConsulta": "2026-12-22",
-   "ultimoSucesso": "2026-12-22",
-   "itens": 200,
-   "erro": "sem conexão com o site"
+   "ultimaConsulta": "2026-12-23",
+   "ultimoSucesso": "2026-12-23",
+   "itens": 200
   },
   "lcp": {
-   "ultimaConsulta": "2026-12-22",
-   "ultimoSucesso": "2026-12-22",
+   "ultimaConsulta": "2026-12-23",
+   "ultimoSucesso": "2026-12-23",
    "itens": 15
   },
   "leis": {
-   "ultimaConsulta": "2026-12-22",
-   "ultimoSucesso": "2026-12-22",
+   "ultimaConsulta": "2026-12-23",
+   "ultimoSucesso": "2026-12-23",
    "itens": 200
   },
   "decretos": {
-   "ultimaConsulta": "2026-12-22",
-   "ultimoSucesso": "2026-12-22",
+   "ultimaConsulta": "2026-12-23",
+   "ultimoSucesso": "2026-12-23",
    "itens": 200
   },
   "tabela-ir": {
-   "ultimaConsulta": "2026-12-22",
-   "ultimoSucesso": "2026-12-22",
-   "itens": 0,
-   "erro": "sem conexão com o site"
+   "ultimaConsulta": "2026-12-23",
+   "ultimoSucesso": "2026-12-23",
+   "itens": 0
   }
  },
  "vistos": {
@@ -701,6 +697,7 @@
   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13013.htm": "2026-12-22",
   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13012.htm": "2026-12-22",
   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13011.htm": "2026-12-22",
-  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa": "2026-12-22"
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa": "2026-12-22",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-transforma-mercadorias-apreendidas-em-oportunidades-e-fortalece-a-formacao-contabil-na-universidade-federal-do-rio-grande-do-norte": "2026-12-23"
  }
 }
