@@ -2,9 +2,9 @@
 
 Atualizado pelo robô. Não edite este arquivo.
 
-- **Última consulta:** 23/12/2026
-- **Resultado:** 7 de 7 fontes automáticas foram consultadas em 23/12/2026.
-- **Aguardando revisão:** [1 aviso(s) em aberto](../../issues?q=is%3Aopen+label%3A%22aguardando+revis%C3%A3o%22)
+- **Última consulta:** 24/12/2026
+- **Resultado:** 7 de 7 fontes automáticas foram consultadas em 24/12/2026.
+- **Aguardando revisão:** [2 aviso(s) em aberto](../../issues?q=is%3Aopen+label%3A%22aguardando+revis%C3%A3o%22)
 - **Regras com conferência vencida:** 0
 - **Regras publicadas:** MEI versão 3, CPF versão 2
 
@@ -12,17 +12,21 @@ Atualizado pelo robô. Não edite este arquivo.
 
 | Situação | Fonte | Última leitura completa | Problema |
 |---|---|---|---|
-| ✅ Consultada | [Receita Federal: notícias](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias/RSS) | 23/12/2026 |  |
-| ✅ Consultada | [Ministério da Fazenda: notícias](https://www.gov.br/fazenda/pt-br/assuntos/noticias) | 23/12/2026 |  |
-| ✅ Consultada | [Portal do Simples Nacional: notícias (inclui o Comitê Gestor)](https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx) | 23/12/2026 |  |
-| ✅ Consultada | [Planalto: leis complementares](https://www.planalto.gov.br/ccivil_03/leis/lcp/quadro_lcp.htm) | 23/12/2026 |  |
-| ✅ Consultada | [Planalto: leis do ano](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/_leis2026.htm) | 23/12/2026 |  |
-| ✅ Consultada | [Planalto: decretos do ano](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/_decretos2026.htm) | 23/12/2026 |  |
-| ✅ Consultada | [Receita Federal: tabela do Imposto de Renda de 2027](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2027) | 23/12/2026 |  |
+| ✅ Consultada | [Receita Federal: notícias](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias/RSS) | 24/12/2026 |  |
+| ✅ Consultada | [Ministério da Fazenda: notícias](https://www.gov.br/fazenda/pt-br/assuntos/noticias) | 24/12/2026 |  |
+| ✅ Consultada | [Portal do Simples Nacional: notícias (inclui o Comitê Gestor)](https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx) | 24/12/2026 |  |
+| ✅ Consultada | [Planalto: leis complementares](https://www.planalto.gov.br/ccivil_03/leis/lcp/quadro_lcp.htm) | 24/12/2026 |  |
+| ✅ Consultada | [Planalto: leis do ano](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/_leis2026.htm) | 24/12/2026 |  |
+| ✅ Consultada | [Planalto: decretos do ano](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/_decretos2026.htm) | 24/12/2026 |  |
+| ✅ Consultada | [Receita Federal: tabela do Imposto de Renda de 2027](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2027) | 24/12/2026 |  |
 | ✋ Conferir à mão | [Diário Oficial da União](https://www.in.gov.br/leiturajornal) | | O site não permite consulta automática. As leis e os decretos chegam pelas páginas do Planalto. |
 | ✋ Conferir à mão | [Planalto: medidas provisórias](https://www4.planalto.gov.br/legislacao/portal-legis/legislacao-1/medidas-provisorias) | | O endereço da lista não permite consulta automática. |
 | ✋ Conferir à mão | [Ministério do Empreendedorismo e Portal do Empreendedor](https://www.gov.br/memp/pt-br/assuntos/noticias) | | A lista de notícias só aparece dentro do navegador. |
 
 ## Últimas novidades encontradas
 
+- 24/12/2026 · Orçamento de 2027: Lei nº 15.595, de 23.12.2026: Abre ao Orçamento de Investimento da União, em favor da BB Ativos S.A., Transportadora Brasileira Gasoduto Bolívia-Brasil S.A. - TBG e Companhia Docas do Ceará - CDC, crédito suplementar no valor de R$ 15.262.700,00, para reforço de dotações constantes da Lei Orçamentária vigente. — [abrir](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15595.htm)
+- 24/12/2026 · Orçamento de 2027: Lei nº 15.594, de 23.12.2026: Abre ao Orçamento Fiscal da União, em favor do Conselho Nacional do Ministério Público, crédito suplementar no valor de R$ 223.198,00, para reforço de dotação constante da Lei Orçamentária vigente. — [abrir](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15594.htm)
+- 24/12/2026 · Orçamento de 2027: Lei nº 15.590, de 23.12.2026: Abre ao Orçamento Fiscal da União, em favor do Ministério da Integração e do Desenvolvimento Regional, crédito suplementar no valor de R$ 3.154.928,00, para reforço de dotações constantes da Lei Orçamentária vigente. — [abrir](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15590.htm)
+- 24/12/2026 · Salário mínimo e INSS: Decreto nº 13.219, de 23.12.2026: Dispõe sobre o valor do salário mínimo a vigorar a partir de 1º de janeiro de 2027. — [abrir](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm)
 - 22/12/2026 · MEI: Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa — [abrir](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa)

@@ -1,38 +1,38 @@
 {
  "fontes": {
   "receita": {
-   "ultimaConsulta": "2026-12-23",
-   "ultimoSucesso": "2026-12-23",
+   "ultimaConsulta": "2026-12-24",
+   "ultimoSucesso": "2026-12-24",
    "itens": 15
   },
   "fazenda": {
-   "ultimaConsulta": "2026-12-23",
-   "ultimoSucesso": "2026-12-23",
+   "ultimaConsulta": "2026-12-24",
+   "ultimoSucesso": "2026-12-24",
    "itens": 30
   },
   "simples": {
-   "ultimaConsulta": "2026-12-23",
-   "ultimoSucesso": "2026-12-23",
+   "ultimaConsulta": "2026-12-24",
+   "ultimoSucesso": "2026-12-24",
    "itens": 200
   },
   "lcp": {
-   "ultimaConsulta": "2026-12-23",
-   "ultimoSucesso": "2026-12-23",
+   "ultimaConsulta": "2026-12-24",
+   "ultimoSucesso": "2026-12-24",
    "itens": 15
   },
   "leis": {
-   "ultimaConsulta": "2026-12-23",
-   "ultimoSucesso": "2026-12-23",
+   "ultimaConsulta": "2026-12-24",
+   "ultimoSucesso": "2026-12-24",
    "itens": 200
   },
   "decretos": {
-   "ultimaConsulta": "2026-12-23",
-   "ultimoSucesso": "2026-12-23",
+   "ultimaConsulta": "2026-12-24",
+   "ultimoSucesso": "2026-12-24",
    "itens": 200
   },
   "tabela-ir": {
-   "ultimaConsulta": "2026-12-23",
-   "ultimoSucesso": "2026-12-23",
+   "ultimaConsulta": "2026-12-24",
+   "ultimoSucesso": "2026-12-24",
    "itens": 0
   }
  },
@@ -698,6 +698,29 @@
   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13012.htm": "2026-12-22",
   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13011.htm": "2026-12-22",
   "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa": "2026-12-22",
-  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-transforma-mercadorias-apreendidas-em-oportunidades-e-fortalece-a-formacao-contabil-na-universidade-federal-do-rio-grande-do-norte": "2026-12-23"
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-transforma-mercadorias-apreendidas-em-oportunidades-e-fortalece-a-formacao-contabil-na-universidade-federal-do-rio-grande-do-norte": "2026-12-23",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-apreende-111-toneladas-de-mercadorias-avaliadas-em-r-50-milhoes-no-porto-do-rio-de-janeiro-1": "2026-12-24",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-policia-federal-atuam-na-interceptacao-de-fuzil-enviado-ao-grande-recife": "2026-12-24",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-formulario-eletronico-para-solicitacoes-relacionadas-ao-registro-especial-de-controle-de-papel-imune": "2026-12-24",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/futuro-ministro-luiz-carlos-trabuco-anuncia-nomes-para-a-equipe-do-ministerio-da-fazenda-em-2027": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15598.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15597.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15596.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15595.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15594.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15593.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15592.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15591.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15590.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13220.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13218.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13217.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13216.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13215.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13214.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13213.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13212.htm": "2026-12-24",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13211.htm": "2026-12-24"
  }
 }
