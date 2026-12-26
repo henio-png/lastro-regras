@@ -1,40 +1,40 @@
 {
  "fontes": {
   "receita": {
-   "ultimaConsulta": "2026-12-25",
+   "ultimaConsulta": "2026-12-26",
    "ultimoSucesso": "2026-12-24",
    "itens": 15,
    "erro": "sem conexão com o site"
   },
   "fazenda": {
-   "ultimaConsulta": "2026-12-25",
+   "ultimaConsulta": "2026-12-26",
    "ultimoSucesso": "2026-12-24",
    "itens": 30,
    "erro": "sem conexão com o site"
   },
   "simples": {
-   "ultimaConsulta": "2026-12-25",
+   "ultimaConsulta": "2026-12-26",
    "ultimoSucesso": "2026-12-24",
    "itens": 200,
    "erro": "sem conexão com o site"
   },
   "lcp": {
-   "ultimaConsulta": "2026-12-25",
-   "ultimoSucesso": "2026-12-25",
+   "ultimaConsulta": "2026-12-26",
+   "ultimoSucesso": "2026-12-26",
    "itens": 15
   },
   "leis": {
-   "ultimaConsulta": "2026-12-25",
-   "ultimoSucesso": "2026-12-25",
+   "ultimaConsulta": "2026-12-26",
+   "ultimoSucesso": "2026-12-26",
    "itens": 200
   },
   "decretos": {
-   "ultimaConsulta": "2026-12-25",
-   "ultimoSucesso": "2026-12-25",
+   "ultimaConsulta": "2026-12-26",
+   "ultimoSucesso": "2026-12-26",
    "itens": 200
   },
   "tabela-ir": {
-   "ultimaConsulta": "2026-12-25",
+   "ultimaConsulta": "2026-12-26",
    "ultimoSucesso": "2026-12-24",
    "itens": 0,
    "erro": "sem conexão com o site"
