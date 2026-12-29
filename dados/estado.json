@@ -1,38 +1,38 @@
 {
  "fontes": {
   "receita": {
-   "ultimaConsulta": "2026-12-28",
-   "ultimoSucesso": "2026-12-28",
+   "ultimaConsulta": "2026-12-29",
+   "ultimoSucesso": "2026-12-29",
    "itens": 15
   },
   "fazenda": {
-   "ultimaConsulta": "2026-12-28",
-   "ultimoSucesso": "2026-12-28",
+   "ultimaConsulta": "2026-12-29",
+   "ultimoSucesso": "2026-12-29",
    "itens": 30
   },
   "simples": {
-   "ultimaConsulta": "2026-12-28",
-   "ultimoSucesso": "2026-12-28",
+   "ultimaConsulta": "2026-12-29",
+   "ultimoSucesso": "2026-12-29",
    "itens": 200
   },
   "lcp": {
-   "ultimaConsulta": "2026-12-28",
-   "ultimoSucesso": "2026-12-28",
+   "ultimaConsulta": "2026-12-29",
+   "ultimoSucesso": "2026-12-29",
    "itens": 15
   },
   "leis": {
-   "ultimaConsulta": "2026-12-28",
-   "ultimoSucesso": "2026-12-28",
+   "ultimaConsulta": "2026-12-29",
+   "ultimoSucesso": "2026-12-29",
    "itens": 200
   },
   "decretos": {
-   "ultimaConsulta": "2026-12-28",
-   "ultimoSucesso": "2026-12-28",
+   "ultimaConsulta": "2026-12-29",
+   "ultimoSucesso": "2026-12-29",
    "itens": 200
   },
   "tabela-ir": {
-   "ultimaConsulta": "2026-12-28",
-   "ultimoSucesso": "2026-12-28",
+   "ultimaConsulta": "2026-12-29",
+   "ultimoSucesso": "2026-12-29",
    "itens": 0
   }
  },
@@ -723,6 +723,10 @@
   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13212.htm": "2026-12-24",
   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13211.htm": "2026-12-24",
   "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027": "2026-12-27",
-  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs": "2026-12-27"
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs": "2026-12-27",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-divulga-primeira-avaliacao-dos-efeitos-economicos-da-tributacao-de-remessas-internacionais": "2026-12-29",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-alerta-para-prazo-de-pagamento-de-boletos-de-arrecadacao-na-ultima-semana-do-ano": "2026-12-29",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-divulga-9a-edicao-do-relatorio-de-projecoes-fiscais": "2026-12-29",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/relatorio-coordenado-pela-spe-subsidia-processo-de-governanca-de-gastos-tributarios": "2026-12-29"
  }
 }
