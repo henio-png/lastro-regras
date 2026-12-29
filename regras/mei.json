@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 3,
- "updatedOn": "2026-12-22",
+ "version": 4,
+ "updatedOn": "2026-12-29",
  "sources": {
   "faq": {
    "title": "gov.br — Perguntas frequentes do MEI",
@@ -45,6 +45,18 @@
    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
    "consultedOn": "2026-12-22",
    "publishedOn": "2025-01-16"
+  },
+  "salario2027": {
+   "title": "Decreto nº 13.219/2026 (salário mínimo de 2027)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D13219.htm",
+   "consultedOn": "2026-12-29",
+   "publishedOn": "2026-12-23"
+  },
+  "adiamento": {
+   "title": "Receita Federal e Comitê Gestor do IBS — comunicado sobre o início da CBS e do IBS",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+   "consultedOn": "2026-12-29",
+   "publishedOn": "2026-12-24"
   },
   "lc123": {
    "title": "Lei Complementar nº 123/2006, art. 18-A",
@@ -301,7 +313,7 @@
    "category": "das",
    "question": "Quanto preciso pagar por mês?",
    "shortAnswer": "Em 2026: {das:comercio} no comércio e indústria, {das:servicos} em serviços e {das:ambos} para quem faz os dois.",
-   "detail": "O valor é o mesmo vendendo muito ou pouco. Ele costuma mudar em janeiro, junto com o salário mínimo. O valor de 2027 ainda não foi confirmado.",
+   "detail": "O valor é o mesmo vendendo muito ou pouco. Ele costuma mudar em janeiro, junto com o salário mínimo. Em 2027, a parte do INSS passa a R$ 87,15 (5% do salário mínimo de R$ 1.743,00). O total da guia de 2027 ainda não foi confirmado: falta saber quando a CBS e o IBS entram nela.",
    "whatToDo": [
     "Veja em \"Meu Imposto\" quanto guardar por mês.",
     "Use sempre o valor que aparece na guia oficial.",
@@ -327,7 +339,7 @@
    ],
    "year": 2026,
    "action": "MY_TAX",
-   "updatedOn": "2026-12-22",
+   "updatedOn": "2026-12-29",
    "reviewOn": "2027-01-04"
   },
   {
@@ -987,7 +999,7 @@
    "category": "reforma",
    "question": "O que são CBS e IBS?",
    "shortAnswer": "São os dois impostos novos da reforma.",
-   "detail": "Eles substituem impostos antigos. Para o MEI, a lei prevê R$ 1,00 por mês em 2027 e 2028: R$ 0,994 de CBS e R$ 0,006 de IBS. Isso não é o DAS inteiro. Na mesma guia continuam o INSS, que é a maior parte, e o imposto do estado ou da cidade.",
+   "detail": "Eles substituem impostos antigos. Para o MEI, a lei prevê R$ 1,00 por mês em 2027 e 2028: R$ 0,994 de CBS e R$ 0,006 de IBS. A cobrança dos dois impostos foi adiada para março de 2027, e não achamos orientação oficial sobre a guia do MEI de janeiro e fevereiro. Isso não é o DAS inteiro. Na mesma guia continuam o INSS, que é a maior parte, e o imposto do estado ou da cidade.",
    "whatToDo": [
     "Você não precisa calcular nem pagar nada por fora."
    ],
@@ -1006,8 +1018,8 @@
     "significa"
    ],
    "year": 2026,
-   "deadline": "Começa em 1º de janeiro de 2027.",
-   "updatedOn": "2026-12-22",
+   "deadline": "Começa em 1º de março de 2027, segundo a Receita Federal. O STF ainda vai analisar essa data.",
+   "updatedOn": "2026-12-29",
    "reviewOn": "2027-01-04"
   },
   {
@@ -1351,8 +1363,8 @@
    "id": "voltar-mei",
    "category": "sair",
    "question": "Saí do MEI por vender demais em 2026. Posso voltar?",
-   "shortAnswer": "Pode, se vendeu até R$ 110.000,00 em 2026 e comunicou que passou do limite.",
-   "detail": "De R$ 81.000,01 a R$ 97.200,00 (até 20% a mais): a volta é automática em 1º de janeiro. De R$ 97.200,01 a R$ 110.000,00: é preciso pedir. Quem abriu em 2026 usa valores proporcionais aos meses, contando o mês de abertura como inteiro. Quem foi tirado do MEI por outro motivo não entra nesta regra.",
+   "shortAnswer": "Pode, se vendeu até R$ 110.000,00 em 2026 e comunicou que passou do limite.",
+   "detail": "De R$ 81.000,01 a R$ 97.200,00 (até 20% a mais): a volta é automática em 1º de janeiro. De R$ 97.200,01 a R$ 110.000,00: é preciso pedir. Quem abriu em 2026 usa valores proporcionais aos meses, contando o mês de abertura como inteiro. Quem foi tirado do MEI por outro motivo não entra nesta regra.",
    "whatToDo": [
     "Consulte a sua situação em \"Consulta Optantes\".",
     "Se precisar pedir, faça a opção no Portal do Simples Nacional."
@@ -1785,14 +1797,14 @@
    "kind": "OBLIGATION",
    "question": "O DAS vai ficar mais caro?",
    "answer": "Deve subir um pouco.",
-   "whatChanged": "A maior parte acompanha o salário mínimo, e o decreto com o valor de 2027 não tinha sido encontrado na data desta consulta. A lei também prevê mais R$ 1,00 por mês para os novos tributos, dentro da mesma guia.",
+   "whatChanged": "A parte do INSS passa a R$ 87,15, porque o salário mínimo subiu. A lei também prevê mais R$ 1,00 por mês para a CBS e o IBS, mas a cobrança deles foi adiada para março. Falta a confirmação oficial de como ficam as guias de janeiro e fevereiro.",
    "who": "Todo MEI.",
    "when": "Na guia de janeiro, que vence em fevereiro de 2027.",
    "whatToDo": "Use o valor que aparecer na guia oficial.",
-   "source": "lc214",
+   "source": "salario2027",
    "awaiting": true,
    "articleId": "valor-imposto",
-   "updatedOn": "2026-12-22",
+   "updatedOn": "2026-12-29",
    "reviewOn": "2027-01-04"
   },
   {
@@ -1886,8 +1898,8 @@
    "id": "retorno-2027",
    "kind": "DEPENDS",
    "question": "Saí do MEI por vender demais em 2026. Posso voltar?",
-   "answer": "Pode, se vendeu até R$ 110.000,00 em 2026.",
-   "whatChanged": "De R$ 81.000,01 a R$ 97.200,00, a volta é automática em 1º de janeiro. De R$ 97.200,01 a R$ 110.000,00, é preciso pedir. Quem abriu em 2026 usa valores proporcionais. Quem saiu do MEI por outro motivo não entra nesta regra.",
+   "answer": "Pode, se vendeu até R$ 110.000,00 em 2026.",
+   "whatChanged": "De R$ 81.000,01 a R$ 97.200,00, a volta é automática em 1º de janeiro. De R$ 97.200,01 a R$ 110.000,00, é preciso pedir. Quem abriu em 2026 usa valores proporcionais. Quem saiu do MEI por outro motivo não entra nesta regra.",
    "who": "Quem comunicou que passou do limite em 2026.",
    "when": "O pedido vai de 4 a 29 de janeiro de 2027.",
    "whatToDo": "Consulte a sua situação em \"Consulta Optantes\", no Portal do Simples Nacional.",
@@ -1916,13 +1928,13 @@
    "kind": "UNCHANGED",
    "question": "Vou pagar imposto sobre cada venda?",
    "answer": "Não.",
-   "whatChanged": "A reforma cria dois impostos novos, a CBS e o IBS. Para o MEI, eles entram no DAS em valor fixo: R$ 1,00 por mês em 2027 e 2028.",
+   "whatChanged": "A reforma cria dois impostos novos, a CBS e o IBS. Para o MEI, eles entram no DAS em valor fixo: R$ 1,00 por mês em 2027 e 2028.",
    "who": "Todo MEI.",
-   "when": "CBS e IBS entram no DAS a partir de 1º de janeiro de 2027.",
+   "when": "A cobrança da CBS e do IBS começa em 1º de março de 2027, segundo a Receita Federal. O STF ainda vai analisar essa data.",
    "whatToDo": "Continue pagando só o DAS.",
-   "source": "lc214",
+   "source": "adiamento",
    "articleId": "imposto-por-venda",
-   "updatedOn": "2026-12-22"
+   "updatedOn": "2026-12-29"
   }
  ]
 }
