@@ -2,29 +2,31 @@
 
 Atualizado pelo robô. Não edite este arquivo.
 
-- **Última consulta:** 29/12/2026
-- **Resultado:** 7 de 7 fontes automáticas foram consultadas em 29/12/2026.
-- **Aguardando revisão:** [3 aviso(s) em aberto](../../issues?q=is%3Aopen+label%3A%22aguardando+revis%C3%A3o%22)
+- **Última consulta:** 30/12/2026
+- **Resultado:** 7 de 7 fontes automáticas foram consultadas em 30/12/2026.
+- **Aguardando revisão:** [4 aviso(s) em aberto](../../issues?q=is%3Aopen+label%3A%22aguardando+revis%C3%A3o%22)
 - **Regras com conferência vencida:** 0
-- **Regras publicadas:** MEI versão 3, CPF versão 2
+- **Regras publicadas:** MEI versão 4, CPF versão 2
 
 ## Fontes
 
 | Situação | Fonte | Última leitura completa | Problema |
 |---|---|---|---|
-| ✅ Consultada | [Receita Federal: notícias](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias/RSS) | 29/12/2026 |  |
-| ✅ Consultada | [Ministério da Fazenda: notícias](https://www.gov.br/fazenda/pt-br/assuntos/noticias) | 29/12/2026 |  |
-| ✅ Consultada | [Portal do Simples Nacional: notícias (inclui o Comitê Gestor)](https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx) | 29/12/2026 |  |
-| ✅ Consultada | [Planalto: leis complementares](https://www.planalto.gov.br/ccivil_03/leis/lcp/quadro_lcp.htm) | 29/12/2026 |  |
-| ✅ Consultada | [Planalto: leis do ano](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/_leis2026.htm) | 29/12/2026 |  |
-| ✅ Consultada | [Planalto: decretos do ano](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/_decretos2026.htm) | 29/12/2026 |  |
-| ✅ Consultada | [Receita Federal: tabela do Imposto de Renda de 2027](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2027) | 29/12/2026 |  |
+| ✅ Consultada | [Receita Federal: notícias](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias/RSS) | 30/12/2026 |  |
+| ✅ Consultada | [Ministério da Fazenda: notícias](https://www.gov.br/fazenda/pt-br/assuntos/noticias) | 30/12/2026 |  |
+| ✅ Consultada | [Portal do Simples Nacional: notícias (inclui o Comitê Gestor)](https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx) | 30/12/2026 |  |
+| ✅ Consultada | [Planalto: leis complementares](https://www.planalto.gov.br/ccivil_03/leis/lcp/quadro_lcp.htm) | 30/12/2026 |  |
+| ✅ Consultada | [Planalto: leis do ano](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/_leis2026.htm) | 30/12/2026 |  |
+| ✅ Consultada | [Planalto: decretos do ano](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/_decretos2026.htm) | 30/12/2026 |  |
+| ✅ Consultada | [Receita Federal: tabela do Imposto de Renda de 2027](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2027) | 30/12/2026 |  |
 | ✋ Conferir à mão | [Diário Oficial da União](https://www.in.gov.br/leiturajornal) | | O site não permite consulta automática. As leis e os decretos chegam pelas páginas do Planalto. |
 | ✋ Conferir à mão | [Planalto: medidas provisórias](https://www4.planalto.gov.br/legislacao/portal-legis/legislacao-1/medidas-provisorias) | | O endereço da lista não permite consulta automática. |
 | ✋ Conferir à mão | [Ministério do Empreendedorismo e Portal do Empreendedor](https://www.gov.br/memp/pt-br/assuntos/noticias) | | A lista de notícias só aparece dentro do navegador. |
 
 ## Últimas novidades encontradas
 
+- 30/12/2026 · Reforma tributária: Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS — [abrir](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs)
+- 30/12/2026 · Imposto de Renda: Lei nº 15.611, de 28.12.2026: Altera a Lei nº 14.172, de 10 de junho de 2021, para ampliar o prazo para aplicação e eventual restituição dos recursos entregues pela União aos Estados e ao Distrito Federal voltados para a garantia do acesso à internet, com fins educacionais, aos estabelecimentos de ensino, aos alunos e aos professores da rede pública de ensino dos Estados, do Distrito Federal e dos — [abrir](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15611.htm)
 - 27/12/2026 · Reforma tributária: COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS — [abrir](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs)
 - 24/12/2026 · Orçamento de 2027: Lei nº 15.595, de 23.12.2026: Abre ao Orçamento de Investimento da União, em favor da BB Ativos S.A., Transportadora Brasileira Gasoduto Bolívia-Brasil S.A. - TBG e Companhia Docas do Ceará - CDC, crédito suplementar no valor de R$ 15.262.700,00, para reforço de dotações constantes da Lei Orçamentária vigente. — [abrir](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15595.htm)
 - 24/12/2026 · Orçamento de 2027: Lei nº 15.594, de 23.12.2026: Abre ao Orçamento Fiscal da União, em favor do Conselho Nacional do Ministério Público, crédito suplementar no valor de R$ 223.198,00, para reforço de dotação constante da Lei Orçamentária vigente. — [abrir](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15594.htm)
