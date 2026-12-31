@@ -1,38 +1,38 @@
 {
  "fontes": {
   "receita": {
-   "ultimaConsulta": "2026-12-30",
-   "ultimoSucesso": "2026-12-30",
+   "ultimaConsulta": "2026-12-31",
+   "ultimoSucesso": "2026-12-31",
    "itens": 15
   },
   "fazenda": {
-   "ultimaConsulta": "2026-12-30",
-   "ultimoSucesso": "2026-12-30",
+   "ultimaConsulta": "2026-12-31",
+   "ultimoSucesso": "2026-12-31",
    "itens": 30
   },
   "simples": {
-   "ultimaConsulta": "2026-12-30",
-   "ultimoSucesso": "2026-12-30",
+   "ultimaConsulta": "2026-12-31",
+   "ultimoSucesso": "2026-12-31",
    "itens": 200
   },
   "lcp": {
-   "ultimaConsulta": "2026-12-30",
-   "ultimoSucesso": "2026-12-30",
+   "ultimaConsulta": "2026-12-31",
+   "ultimoSucesso": "2026-12-31",
    "itens": 15
   },
   "leis": {
-   "ultimaConsulta": "2026-12-30",
-   "ultimoSucesso": "2026-12-30",
+   "ultimaConsulta": "2026-12-31",
+   "ultimoSucesso": "2026-12-31",
    "itens": 200
   },
   "decretos": {
-   "ultimaConsulta": "2026-12-30",
-   "ultimoSucesso": "2026-12-30",
+   "ultimaConsulta": "2026-12-31",
+   "ultimoSucesso": "2026-12-31",
    "itens": 200
   },
   "tabela-ir": {
-   "ultimaConsulta": "2026-12-30",
-   "ultimoSucesso": "2026-12-30",
+   "ultimaConsulta": "2026-12-31",
+   "ultimoSucesso": "2026-12-31",
    "itens": 0
   }
  },
@@ -753,6 +753,25 @@
   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15601.htm": "2026-12-30",
   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15600.htm": "2026-12-30",
   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15599.htm": "2026-12-30",
-  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13221.htm": "2026-12-30"
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13221.htm": "2026-12-30",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial": "2026-12-31",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027": "2026-12-31",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs": "2026-12-31",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria": "2026-12-31",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/sistema-receitanet-tera-parada-programada-para-manutencao": "2026-12-31",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-forcas-de-seguranca-apreendem-63-kg-de-drogas-em-fundo-falso-de-caminhao": "2026-12-31",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cmn-define-regras-de-linha-de-credito-de-ate-r-3-bilhoes-para-empresas-aereas-em-2027": "2026-12-31",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cmn-remaneja-limites-de-credito-do-setor-publico-em-2026-e-fixa-limites-para-2027": "2026-12-31",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/mudancas-na-tributacao-do-simples-nacional-sao-adiadas-para-marco-de-2027": "2026-12-31",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027": "2026-12-31",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria": "2026-12-31",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/contas-do-governo-central-melhoram-r-11-1-bilhoes-em-novembro-com-alta-real-de-10-5-na-receita-liquida": "2026-12-31",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-anuncia-parada-programada-do-sistema-receitanet-para-manutencao": "2026-12-31",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15621.htm": "2026-12-31",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15620.htm": "2026-12-31",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15619.htm": "2026-12-31",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15618.htm": "2026-12-31",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13223.htm": "2026-12-31",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13222.htm": "2026-12-31"
  }
 }
