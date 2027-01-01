@@ -1,38 +1,40 @@
 {
  "fontes": {
   "receita": {
-   "ultimaConsulta": "2026-12-31",
-   "ultimoSucesso": "2026-12-31",
+   "ultimaConsulta": "2027-01-01",
+   "ultimoSucesso": "2027-01-01",
    "itens": 15
   },
   "fazenda": {
-   "ultimaConsulta": "2026-12-31",
-   "ultimoSucesso": "2026-12-31",
+   "ultimaConsulta": "2027-01-01",
+   "ultimoSucesso": "2027-01-01",
    "itens": 30
   },
   "simples": {
-   "ultimaConsulta": "2026-12-31",
-   "ultimoSucesso": "2026-12-31",
+   "ultimaConsulta": "2027-01-01",
+   "ultimoSucesso": "2027-01-01",
    "itens": 200
   },
   "lcp": {
-   "ultimaConsulta": "2026-12-31",
-   "ultimoSucesso": "2026-12-31",
+   "ultimaConsulta": "2027-01-01",
+   "ultimoSucesso": "2027-01-01",
    "itens": 15
   },
   "leis": {
-   "ultimaConsulta": "2026-12-31",
+   "ultimaConsulta": "2027-01-01",
    "ultimoSucesso": "2026-12-31",
-   "itens": 200
+   "itens": 200,
+   "erro": "a página mudou de endereço"
   },
   "decretos": {
-   "ultimaConsulta": "2026-12-31",
+   "ultimaConsulta": "2027-01-01",
    "ultimoSucesso": "2026-12-31",
-   "itens": 200
+   "itens": 200,
+   "erro": "a página mudou de endereço"
   },
   "tabela-ir": {
-   "ultimaConsulta": "2026-12-31",
-   "ultimoSucesso": "2026-12-31",
+   "ultimaConsulta": "2027-01-01",
+   "ultimoSucesso": "2027-01-01",
    "itens": 0
   }
  },
@@ -772,6 +774,17 @@
   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15619.htm": "2026-12-31",
   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15618.htm": "2026-12-31",
   "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13223.htm": "2026-12-31",
-  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13222.htm": "2026-12-31"
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13222.htm": "2026-12-31",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-de-apoio-e-agradecimento-as-equipes-da-fronteira": "2027-01-01",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-extingue-fator-de-ajuste-para-regularizacao-de-obras-de-construcao-civil": "2027-01-01",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-policia-federal-apreendem-mais-de-10-kg-de-cocaina-no-aeroporto-do-galeao": "2027-01-01",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria": "2027-01-01",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais": "2027-01-01",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/juros-dos-titulos-da-divida-publica-caem-em-novembro": "2027-01-01",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-instala-comite-para-unificar-a-interpretacao-dos-novos-tributos": "2027-01-01",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria": "2027-01-01",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial": "2027-01-01",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/desoneracao-da-gasolina-sera-prorrogada-ate-31-de-janeiro-com-novo-valor": "2027-01-01",
+  "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=aca0a06c-add5-4d08-851d-a587e152529f": "2027-01-01"
  }
 }

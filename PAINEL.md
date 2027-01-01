@@ -2,9 +2,9 @@
 
 Atualizado pelo robô. Não edite este arquivo.
 
-- **Última consulta:** 31/12/2026
-- **Resultado:** 7 de 7 fontes automáticas foram consultadas em 31/12/2026.
-- **Aguardando revisão:** [5 aviso(s) em aberto](../../issues?q=is%3Aopen+label%3A%22aguardando+revis%C3%A3o%22)
+- **Última consulta:** 01/01/2027
+- **Resultado:** 5 de 7 fontes automáticas foram consultadas em 01/01/2027.
+- **Aguardando revisão:** [6 aviso(s) em aberto](../../issues?q=is%3Aopen+label%3A%22aguardando+revis%C3%A3o%22)
 - **Regras com conferência vencida:** 0
 - **Regras publicadas:** MEI versão 4, CPF versão 2
 
@@ -12,19 +12,24 @@ Atualizado pelo robô. Não edite este arquivo.
 
 | Situação | Fonte | Última leitura completa | Problema |
 |---|---|---|---|
-| ✅ Consultada | [Receita Federal: notícias](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias/RSS) | 31/12/2026 |  |
-| ✅ Consultada | [Ministério da Fazenda: notícias](https://www.gov.br/fazenda/pt-br/assuntos/noticias) | 31/12/2026 |  |
-| ✅ Consultada | [Portal do Simples Nacional: notícias (inclui o Comitê Gestor)](https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx) | 31/12/2026 |  |
-| ✅ Consultada | [Planalto: leis complementares](https://www.planalto.gov.br/ccivil_03/leis/lcp/quadro_lcp.htm) | 31/12/2026 |  |
-| ✅ Consultada | [Planalto: leis do ano](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/_leis2026.htm) | 31/12/2026 |  |
-| ✅ Consultada | [Planalto: decretos do ano](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/_decretos2026.htm) | 31/12/2026 |  |
-| ✅ Consultada | [Receita Federal: tabela do Imposto de Renda de 2027](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2027) | 31/12/2026 |  |
+| ✅ Consultada | [Receita Federal: notícias](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias/RSS) | 01/01/2027 |  |
+| ✅ Consultada | [Ministério da Fazenda: notícias](https://www.gov.br/fazenda/pt-br/assuntos/noticias) | 01/01/2027 |  |
+| ✅ Consultada | [Portal do Simples Nacional: notícias (inclui o Comitê Gestor)](https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx) | 01/01/2027 |  |
+| ✅ Consultada | [Planalto: leis complementares](https://www.planalto.gov.br/ccivil_03/leis/lcp/quadro_lcp.htm) | 01/01/2027 |  |
+| ⚠️ Falhou | [Planalto: leis do ano](https://www.planalto.gov.br/ccivil_03/_ato2027-2030/2027/lei/_leis2027.htm) | 31/12/2026 | a página mudou de endereço |
+| ⚠️ Falhou | [Planalto: decretos do ano](https://www.planalto.gov.br/ccivil_03/_ato2027-2030/2027/decreto/_decretos2027.htm) | 31/12/2026 | a página mudou de endereço |
+| ✅ Consultada | [Receita Federal: tabela do Imposto de Renda de 2027](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2027) | 01/01/2027 |  |
 | ✋ Conferir à mão | [Diário Oficial da União](https://www.in.gov.br/leiturajornal) | | O site não permite consulta automática. As leis e os decretos chegam pelas páginas do Planalto. |
 | ✋ Conferir à mão | [Planalto: medidas provisórias](https://www4.planalto.gov.br/legislacao/portal-legis/legislacao-1/medidas-provisorias) | | O endereço da lista não permite consulta automática. |
 | ✋ Conferir à mão | [Ministério do Empreendedorismo e Portal do Empreendedor](https://www.gov.br/memp/pt-br/assuntos/noticias) | | A lista de notícias só aparece dentro do navegador. |
 
 ## Últimas novidades encontradas
 
+- 01/01/2027 · Reforma tributária: Receita Federal divulga novo Perguntas e Respostas sobre a transição da Reforma Tributária — [abrir](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria)
+- 01/01/2027 · Reforma tributária: Reforma Tributária: Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país — [abrir](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais)
+- 01/01/2027 · Reforma tributária: Reforma Tributária instala comitê para unificar a interpretação dos novos tributos — [abrir](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-instala-comite-para-unificar-a-interpretacao-dos-novos-tributos)
+- 01/01/2027 · Reforma tributária: Receita Federal divulga novo Perguntas e Respostas sobre a Reforma Tributária — [abrir](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria)
+- 01/01/2027 · Simples Nacional, Reforma tributária: Simples Nacional: mudanças na tributação da Reforma Tributária ficam para março de 2027 — [abrir](https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=aca0a06c-add5-4d08-851d-a587e152529f)
 - 31/12/2026 · Reforma tributária: Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial — [abrir](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial)
 - 31/12/2026 · Simples Nacional, Reforma tributária: Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027 — [abrir](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027)
 - 31/12/2026 · Reforma tributária: Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária — [abrir](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria)
