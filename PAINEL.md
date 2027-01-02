@@ -2,8 +2,8 @@
 
 Atualizado pelo robô. Não edite este arquivo.
 
-- **Última consulta:** 01/01/2027
-- **Resultado:** 5 de 7 fontes automáticas foram consultadas em 01/01/2027.
+- **Última consulta:** 02/01/2027
+- **Resultado:** 5 de 7 fontes automáticas foram consultadas em 02/01/2027.
 - **Aguardando revisão:** [6 aviso(s) em aberto](../../issues?q=is%3Aopen+label%3A%22aguardando+revis%C3%A3o%22)
 - **Regras com conferência vencida:** 0
 - **Regras publicadas:** MEI versão 4, CPF versão 2
@@ -12,13 +12,13 @@ Atualizado pelo robô. Não edite este arquivo.
 
 | Situação | Fonte | Última leitura completa | Problema |
 |---|---|---|---|
-| ✅ Consultada | [Receita Federal: notícias](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias/RSS) | 01/01/2027 |  |
-| ✅ Consultada | [Ministério da Fazenda: notícias](https://www.gov.br/fazenda/pt-br/assuntos/noticias) | 01/01/2027 |  |
-| ✅ Consultada | [Portal do Simples Nacional: notícias (inclui o Comitê Gestor)](https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx) | 01/01/2027 |  |
-| ✅ Consultada | [Planalto: leis complementares](https://www.planalto.gov.br/ccivil_03/leis/lcp/quadro_lcp.htm) | 01/01/2027 |  |
+| ✅ Consultada | [Receita Federal: notícias](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias/RSS) | 02/01/2027 |  |
+| ✅ Consultada | [Ministério da Fazenda: notícias](https://www.gov.br/fazenda/pt-br/assuntos/noticias) | 02/01/2027 |  |
+| ✅ Consultada | [Portal do Simples Nacional: notícias (inclui o Comitê Gestor)](https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx) | 02/01/2027 |  |
+| ✅ Consultada | [Planalto: leis complementares](https://www.planalto.gov.br/ccivil_03/leis/lcp/quadro_lcp.htm) | 02/01/2027 |  |
 | ⚠️ Falhou | [Planalto: leis do ano](https://www.planalto.gov.br/ccivil_03/_ato2027-2030/2027/lei/_leis2027.htm) | 31/12/2026 | a página mudou de endereço |
 | ⚠️ Falhou | [Planalto: decretos do ano](https://www.planalto.gov.br/ccivil_03/_ato2027-2030/2027/decreto/_decretos2027.htm) | 31/12/2026 | a página mudou de endereço |
-| ✅ Consultada | [Receita Federal: tabela do Imposto de Renda de 2027](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2027) | 01/01/2027 |  |
+| ✅ Consultada | [Receita Federal: tabela do Imposto de Renda de 2027](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2027) | 02/01/2027 |  |
 | ✋ Conferir à mão | [Diário Oficial da União](https://www.in.gov.br/leiturajornal) | | O site não permite consulta automática. As leis e os decretos chegam pelas páginas do Planalto. |
 | ✋ Conferir à mão | [Planalto: medidas provisórias](https://www4.planalto.gov.br/legislacao/portal-legis/legislacao-1/medidas-provisorias) | | O endereço da lista não permite consulta automática. |
 | ✋ Conferir à mão | [Ministério do Empreendedorismo e Portal do Empreendedor](https://www.gov.br/memp/pt-br/assuntos/noticias) | | A lista de notícias só aparece dentro do navegador. |
